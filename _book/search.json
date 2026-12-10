@@ -1,0 +1,617 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Data Skills for the Digital World",
+    "section": "",
+    "text": "Welcome!\nThis is the companion website to the module LI Data Skills for the Digital World (39274) at the University of Birmingham for Spring semester 2026-27.\nThis module will introduce you to quantitative, data-oriented methods that are increasingly common in the study of language and the humanities, with an emphasis on the development of practical skills for future work at university and beyond. Throughout the course, you’ll be introduced to the practical and critical skills you need to work confidently with quantitative data, regardless of your background. The module focuses on introducing data analysis and statistics in a way that is accessible to language and humanities students, and on getting you underway with analysis of your own data.\nIn this module we will work with the R statistical programming environment (https://www.r-project.org/), which is widely used in linguistics and other scientific fields, but you don’t need any prior coding or statistics experience, only your critical thinking skills. We start from first principles in R, and we keep the toolkit deliberately small and consistent throughout the term, so that once you’re comfortable with the basics you can focus your energy where it matters most: thinking carefully about what data can and can’t tell you.\nThroughout the term, we’ll work with a single running case study, a dataset of pop-song lyrics, that lets us ask increasingly sophisticated questions about the same material. How was it collected, who or what is it missing, how should it be visualised, and what can it really tell us? Along the way we’ll cover data organisation, visualisation, text analysis, reproducible workflows, and exploratory statistics, always bearing in mind the same central question: is this data trustworthy, and am I representing it honestly?\nEach week pairs a hands-on workshop with a smaller, (mostly) coding-free seminar for discussion and critique. You’ll do a lot of your coding practice before class, so that class time is spent on the harder and more interesting work of interpreting, questioning, and communicating what the data shows.",
+    "crumbs": [
+      "Welcome!"
+    ]
+  },
+  {
+    "objectID": "index.html#learning-objectives",
+    "href": "index.html#learning-objectives",
+    "title": "Data Skills for the Digital World",
+    "section": "Learning Objectives",
+    "text": "Learning Objectives\nBy the end of the module you will be able to:\n\nDemonstrate understanding of methods for collection and management of textual and quantitative data, including knowledge of methods in data annotation, open science principles, and data ethics, and critical assessment of a dataset’s provenance and trustworthiness\nDemonstrate working knowledge of design principles for the effective presentation, communication, and documentation of both quantitative and qualitative information\nDemonstrate working knowledge of common methods for exploratory analysis of various data types, including both numeric and textual data\nDemonstrate working knowledge of the statistical programming environment R, including the ability to write clearly annotated, reproducible code",
+    "crumbs": [
+      "Welcome!"
+    ]
+  },
+  {
+    "objectID": "index.html#assessments-and-other-details",
+    "href": "index.html#assessments-and-other-details",
+    "title": "Data Skills for the Digital World",
+    "section": "Assessments and other details",
+    "text": "Assessments and other details\nVarious course-specific details, including the assessment brief, contact information, and so on, can be found on the module Canvas page. This is to ensure that key information is kept up-to-date, secure, and accessible to all enrolled students.",
+    "crumbs": [
+      "Welcome!"
+    ]
+  },
+  {
+    "objectID": "index.html#acknowledgements",
+    "href": "index.html#acknowledgements",
+    "title": "Data Skills for the Digital World",
+    "section": "Acknowledgements",
+    "text": "Acknowledgements\nThis book/website was built in Quarto and is hosted on GitHub Pages as part of their support of open source software and communities. This material is and will always be free, licensed under the CC BY-NC-SA 4.0 License.",
+    "crumbs": [
+      "Welcome!"
+    ]
+  },
+  {
+    "objectID": "00-01_outline.html",
+    "href": "00-01_outline.html",
+    "title": "Weekly outline",
+    "section": "",
+    "text": "Topic by week\nHere you can find a breakdown of the topics we’ll cover each week.",
+    "crumbs": [
+      "Preliminaries",
+      "Weekly outline"
+    ]
+  },
+  {
+    "objectID": "00-01_outline.html#primary-texts",
+    "href": "00-01_outline.html#primary-texts",
+    "title": "Weekly outline",
+    "section": "Primary texts",
+    "text": "Primary texts\nMany of these have freely available online versions, which I’ve provided links to.\n\nBaumer, B.S., Kaplan, D.T. and Horton, N.J. (2024) Modern data science with R. 3nd edition. Milton: Chapman and Hall/CRC. Available at: https://mdsr-book.github.io/mdsr3e/.\nBergstrom, C.T. and West, J.D. (2021) Calling bullshit: the art of skepticism in a data-driven world. Random House Trade Paperback Edition. New York: Random House.\nD’Ignazio, C. and Klein, L.F. (2020) Data feminism. Cambridge, Massachusetts London, England: The MIT Press. Available at: https://data-feminism.mitpress.mit.edu.\nHealy, K. (2019) Data visualization: a practical introduction. Princeton NJ Oxford: Princeton University Press.\nKabacoff, R. (2024) Modern data visualization with R. Chapman & Hall/CRC the R series. First edition. Boca Raton London New York: CRC Press, Taylor & Francis Group. Available at: https://rkabacoff.github.io/datavis/\nKnaflic, C.N. (2015) Storytelling with data: a data visualization guide for business professionals. Hoboken, New Jersey: Wiley.\nSilge, J. and Robinson, D. (2017) Text mining with R: a tidy approach. First edition. Beijing; Boston: O’Reilly. (00351). Available at: https://www.tidytextmining.com/.\nWheelan, C. (2013) Naked Statistics: Stripping the Dread from the Data. First Edition. New York London: W. W. Norton & Co.\nWickham, H., Çetinkaya-Rundel, M. and Grolemund, G. (2023) R for data science. 2nd edition. Beijing Boston Farnham Sebastopol Tokyo: O’Reilly. Available at: https://r4ds.hadley.nz/.",
+    "crumbs": [
+      "Preliminaries",
+      "Weekly outline"
+    ]
+  },
+  {
+    "objectID": "00-02_anyone_can_code.html",
+    "href": "00-02_anyone_can_code.html",
+    "title": "Anyone can learn to code!",
+    "section": "",
+    "text": "Overcoming anxiety about coding\nI understand that programming (or ‘coding’) may feel intimidating if you are coming from a humanities background. Coding might feel like a foreign language, full of strange symbols and complex logic. And it should, because a programming language is a language—just a man-made one! But the fact is that you already have many skills that will translate into the world of programming, you just need to convince yourself that you can do it.\nBefore we start though, it’s worth acknowledging that programming is not a natural thing to do. Nor is it a superior form of knowledge or analysis, and it is not necessarily the best way to approach a given problem, even if many data analysts seem to be saying so. I’m not one of those who argue that coding is a necessary skill for every person, but I assume that if you’re in this module, you are here to learn more about it!\nMiriam Posner, a professor of Digital Humanities and information studies at UCLA, wrote an excellent blog post about why people should think before they “exhort everyone to code”. In her post, Posner discusses that certain kinds of people, like middle-class white men, are more likely to be exposed to programming languages at a young age and are less likely to experience sexism and racism while learning programming languages. Programming knowledge is (still) a highly gendered (and racialised) thing, she argues, and there is lots of anecdotal evidence to support this.\nOne of my aims in this course is to convince you that regardless of who you are or where you come from, you can learn to code. Coding is no different from any of the other skills you’ve acquired in life, such as learning to read and write, ride a bike or drive a car, play an instrument, speak another language, and so on. Some of these skills may have come to you more easily than others, but everyone makes mistakes in the beginning and no one ever becomes skilled at anything without a lot of time and effort.",
+    "crumbs": [
+      "Preliminaries",
+      "Anyone can learn to code!"
+    ]
+  },
+  {
+    "objectID": "00-02_anyone_can_code.html#overcoming-anxiety-about-coding",
+    "href": "00-02_anyone_can_code.html#overcoming-anxiety-about-coding",
+    "title": "Anyone can learn to code!",
+    "section": "",
+    "text": "“How it works” https://xkcd.com/385/\n\n\n\n\nRemember:\n\nCoding is about logical thinking and creativity not advanced maths. You don’t need to be a maths whiz—for most things you don’t need maths at all!\nEveryone starts somewhere. There’s no shame in being a beginner! There are many supportive resources designed for people like you.\nFocus on the process. Embrace the challenges, celebrate small victories, and don’t be afraid to ask for help when you need it.\nPractice, practice, practice!",
+    "crumbs": [
+      "Preliminaries",
+      "Anyone can learn to code!"
+    ]
+  },
+  {
+    "objectID": "00-02_anyone_can_code.html#why-learn-a-programming-language",
+    "href": "00-02_anyone_can_code.html#why-learn-a-programming-language",
+    "title": "Anyone can learn to code!",
+    "section": "Why learn a programming language?",
+    "text": "Why learn a programming language?\nSo programming may not be a natural or neutral skill, but it can be a very useful one. A few things even just a little bit of coding can do for you:\n\nEnhance Problem-Solving and Critical Thinking: Coding exercises your analytical muscles by forcing you to break down large problems into smaller steps, identify patterns, and find creative solutions.\nUnlock New Ways to Express and Share Ideas: Code can become a tool for creativity. Imagine building interactive projects that illustrate theoretical concepts, visualize information in new ways, or create digital tools to aid and communicate your work (like this book/site).\nExpand Research Possibilities: Many humanities fields use digital methods and computational analysis. Basic programming skills can help you work with data, analyse texts at scale, and uncover hidden patterns.\nHelp You Become a Better Communicator: Learning the language of programming will help you communicate more effectively with others (students, colleagues, employers) and understand how technology shapes our world.\nImprove Efficiency: Even basic coding knowledge can help you streamline tasks for more efficient organisation.\nEnable you to create fully reproducible workflows: When you record the steps of your work in code, that code serves as a record of everything you have done and can then be used to replicate your work exactly as you originally did it. Reproducibility is a big issue particularly in the academic world. “Point-and-click” tools like Excel and many other applications do not record the actions you take, which makes it impossible for someone (including yourself) to know what exactly has been done.\nBoost Digital Literacy: Understanding “how things work” behind the scenes is incredibly empowering. Coding gives you a peek into the inner workings of websites, apps, and digital tools you use daily.",
+    "crumbs": [
+      "Preliminaries",
+      "Anyone can learn to code!"
+    ]
+  },
+  {
+    "objectID": "00-02_anyone_can_code.html#why-learn-r",
+    "href": "00-02_anyone_can_code.html#why-learn-r",
+    "title": "Anyone can learn to code!",
+    "section": "Why learn R?",
+    "text": "Why learn R?\nWhen it comes to programming languages for data analysis, there are a lot of options out there. You’ll find a lot of discussion online about “which language is better, Python or R or …” I find these debates tiresome and particularly unhelpful to beginners. What really matters is that you just get started with any language, and develop the skills to work efficiently in that language. Once you have one language under your belt, adapting to another becomes much easier. Different languages have their (dis)advantages, and in time you can find one that works best for what you need.\nIn this module, our main objective is to get you comfortable in the world of coding, and R is a very powerful, yet very friendly place to start, especially for those who have no background of computing. So, let’s enjoy the journey of learning a simple yet flexible language for exploring data!\nMy personal reasons for using R:\n\nIt’s still the best tool for for data visualization\nIt was designed for statistical analysis, so has a massive suite of data science tools\nIt’s code is (can be) very readable, especially with ‘tidy’ syntax",
+    "crumbs": [
+      "Preliminaries",
+      "Anyone can learn to code!"
+    ]
+  },
+  {
+    "objectID": "00-02_anyone_can_code.html#but-python",
+    "href": "00-02_anyone_can_code.html#but-python",
+    "title": "Anyone can learn to code!",
+    "section": "But Python…",
+    "text": "But Python…\nIt is true that Python is becoming more popular among dedicated data scientists and IT / NLP specialists. But in practice, there is not much you can do in Python that can’t be done in R, and vice versa. Generally speaking, if you want to go into the industry and become a developer or programmer, you might be better off with Python (or another language like Rust). Python also has better interfaces with modern Large Language Models and AI platforms, making it very attractive for folks wanting to utilise AI programmatically.\nThat said, if you are planning to continue on in academia, or in a role that focuses on communication with some data analysis, I would definitely recommend R.",
+    "crumbs": [
+      "Preliminaries",
+      "Anyone can learn to code!"
+    ]
+  },
+  {
+    "objectID": "00-03_installing_r.html",
+    "href": "00-03_installing_r.html",
+    "title": "Setting up your system",
+    "section": "",
+    "text": "Installing R and RStudio\nThere are two key programs that must be installed: R and RStudio. These are not the same thing! R is a programming language that runs computations, while RStudio is an integrated development environment (IDE), that is, an interface for working in R with many convenient features and tools.\nYou can think of the difference in term of a car metaphor:\nYour car only really needs an engine (R) to run, but having a speedometer and other instruments (RStudio) makes driving a lot easier. Even though they are distinct, for our purposes we will be treating R and RStudio as the same for this class. When I say “let’s open R”, understand that I mean RStudio. I almost never work in the native R interface any more, although that’s how I learned it (back before RStudio existed).\nFirst we need to download and install R on your system: https://cloud.r-project.org/\nNext we’ll download and install RStudio. As the site explains, “the RStudio integrated development environment (IDE) is a set of tools built to help you be more productive with R and Python. It includes a console, syntax-highlighting editor that supports direct code execution. It also features tools for plotting, viewing history, debugging and managing your workspace.”\nYou’ll want to download RStudio Desktop (the free version): https://posit.co/downloads/\nAfter you install both R and RStudio on your computer, you’ll have two new applications you can open. We will always work in RStudio.",
+    "crumbs": [
+      "Preliminaries",
+      "Setting up your system"
+    ]
+  },
+  {
+    "objectID": "00-03_installing_r.html#installing-r-and-rstudio",
+    "href": "00-03_installing_r.html#installing-r-and-rstudio",
+    "title": "Setting up your system",
+    "section": "",
+    "text": "R\n\n\n\n\n\n\n\n\n\n\nMore on IDEs\n\n\n\nMost coding in any language is done using an IDE, some of which work for multiple languages. There are many options available, e.g. Visual Studio Code and PyCharm, but RStudio is by far the best for working with R. You can learn more about IDEs here and here. These days it’s even more common to work in notebooks with Jupyter or Google Colab, especially when working in Python, but we’ll come back to those later.",
+    "crumbs": [
+      "Preliminaries",
+      "Setting up your system"
+    ]
+  },
+  {
+    "objectID": "00-03_installing_r.html#sec-rstudio-elements",
+    "href": "00-03_installing_r.html#sec-rstudio-elements",
+    "title": "Setting up your system",
+    "section": "RStudio elements",
+    "text": "RStudio elements\nThe RStudio IDE can be a lot to take in at first. But we will focus on only some core elements, and it should not take long to get the hang of it. RStudio is designed to help make coding in R more efficient, and to use it effectively just takes some practice. If you can use tools like MS Word or Powerpoint, you can learn to use RStudio.\nYou’ll notice that there are a number of drop-down menus at the top, which provide options that allow you to do some things without writing out lines of code. The goal will be to get comfortable doing as much as you can with code, but don’t be afraid to use whatever method is easiest to get the job done. By design, the menu options are limited in comparison to what you can code yourself, but they may feel more user-friendly for those not used to coding, and can provide useful shortcuts.\nThe RStudio user interface has 4 primary panes (Figure 1).\n\n\n\n\n\n\nFigure 1: RStudio pane layout\n\n\n\nWe’ll look at these in more detail later, but in a nutshell:\n\nSource pane, where you can view and edit various code-related files, such as .R, .qmd, .py. This is where you write in the code you want R to run. I like to think of this as the “recipe” pane, where we will put together all the instructions for R to do stuff\nConsole pane, where code will be executed. If the source pane is where we write our recipes, the console is where the cooking happens. You can type code directly in the console as you do in the text editor, as well as see output.\nEnvironment pane, containing the Environment, History, Connections, Build, and Tutorial tabs. The Environment contains all the datasets, functions and variable that have been loaded into the R session. These are like your “ingredients” in our cooking metaphor.\nOutput pane, containing the Files, Plots, Packages, Help, Viewer, and Presentation tabs.\n\nFull details of RStudio’s layout can be found here: https://docs.posit.co/ide/user/ide/guide/ui/ui-panes.html#console\n\n\n\n\n\n\nCustomising your pane layout\n\n\n\nRStudio panes can be customised going to “Tools” &gt; “Global Options…” and clicking on “Pane Layout”. I prefer to set my Source pane and Console panes on opposite sides, so I have enough room to write code in the editor while still being able to see it run in the console. There is a lot you can do to make your layout suit your style: Customizing RStudio",
+    "crumbs": [
+      "Preliminaries",
+      "Setting up your system"
+    ]
+  },
+  {
+    "objectID": "00-03_installing_r.html#sec-packages",
+    "href": "00-03_installing_r.html#sec-packages",
+    "title": "Setting up your system",
+    "section": "Installing and loading packages",
+    "text": "Installing and loading packages\nTo get the most out of R we’ll have to install additional packages. Packages are collections of functions and datasets that have been created by users to add specific functionality to R.\nThe directories in R where packages are stored are called libraries. And to use the data or functions included in a package you must first install the package from either an online repository (most common), or from a file on your local computer. The official repository of R packages is CRAN but many users also develop and host packages on GitHub. Currently there are many thousands of packages available packages on CRAN, and many more hosted elsewhere. All of these are free for anyone to use.\nThe basic R installation comes with a set of standard (or base) packages which are available when you start R. Base packages contain the basic functions that allow R to work, and enable standard statistical and graphical functions on datasets. Many functions for mathematical calculations or manipulating text are available in the base installation. But there are many more that we will need to install ourselves.\n\nInstalling packages with RStudio\nThe easiest way for beginners it to go to the “Tools” menu in RStudio and click “Install packages…” to open up the window below:\n\n\n\n\n\n\nFigure 2: Install packages window\n\n\n\nThen just type the name(s) of the package(s) you want to install and click “Install”. You can do several at a time if you separate the names with a comma.\n\n\nInstalling packages with the console\nTo install an R package in the console, go to the console and type at the command line:\n\ninstall.packages(\"thepackagename\")\n\nR will download the package from CRAN, so you’ll need to be connected to the internet. Note that the package name is in quotes. You can install multiple packages by enclosing the packages in the c() function with the names separated by a comma.\n\ninstall.packages(c(\"package1\", \"package2\", \"package3\"))\n\nWhen you install a package you will see some printout in the console, and you may get a message something like also installing the dependencies 'packageA', 'packageB. Don’t worry! This is normal. It’s telling you that the package you are currently trying to install uses data or functions that are contained in yet another package, which also must be installed. So your package is depenedent on those other packages, and R is kindly installing these dependencies for you :)\n\n\nLoading packages\nThere is one more crucial distinction that you need to understand, which is the difference between having a package installed on your computer, and having a package loaded in a working R session. You only need to install a package to your computer once, but you will need to load it whenever you want to use it in any given R session.\nSo, once you have a package installed, you must then load it into your workspace to use in your current R session. To load a package you use the library() function.\n\nlibrary(\"thepackagename\")\nlibrary(thepackagename) # this works too\n\nA couple things to note:\n\nThe terms package and library are often used synonymously, so try to not to get confused. You install ‘packages’ but load ‘libraries’ (I don’t know why they designed it this way…)\nRemember: You only need to install a package once. You can restart R and it will still be installed. But you must load a package every time you restart R.",
+    "crumbs": [
+      "Preliminaries",
+      "Setting up your system"
+    ]
+  },
+  {
+    "objectID": "00-03_installing_r.html#sec-check-setup",
+    "href": "00-03_installing_r.html#sec-check-setup",
+    "title": "Setting up your system",
+    "section": "Check your setup!",
+    "text": "Check your setup!\nNow you should be ready to go. But just in case, I’ve put together a script (with help from Claude) to check your installation, and install the following key packages:\n\n{tidyverse}: the workhorse package for this module (more on this later)\n{janitor}: a great package for cleaning up dataframes\n{tidytext}: a very useful package for working with text data\n{rmarkdown}: crucial package for ‘literate programming’\n\n Download check script \n\nDownload the the R script Week_00_check_setup.R above and put it somewhere you will remember\nOpen RStudio (not R), and open this file with “File &gt; Open file…”\nLook in the Source pane and click the “Source” button in the upper right. This will execute the entire script in one go. You should see some output in the Console pane below as the script runs.\nIf you get an “ALL CHECKS PASSED” message, great. If not contact me and we can troubleshoot. if it runs successfully, you never need to run this again.",
+    "crumbs": [
+      "Preliminaries",
+      "Setting up your system"
+    ]
+  },
+  {
+    "objectID": "00-04_how_to_use_this.html",
+    "href": "00-04_how_to_use_this.html",
+    "title": "How each week works",
+    "section": "",
+    "text": "Recommendation 1: Create a project working directory\nEvery week follows the same four-part structure, designed to help you put your effort where it counts most.\nIn all these activities I want to encourage you to explore on your own first, then if that fails, try again! Before you look at the answer or ask for help, try pushing a bit further on your own first: tweak the code, see what breaks, and use an AI tool (as outlined in our AI guidance) to troubleshoot when you get stuck. Struggling with a problem for a few minutes before you get unstuck is often where the real learning happens.\nEach week’s content can be found on the relevant week’s page. I strongly recommend you keep all your files (code and data) in a single working directory that you name clearly, e.g. data_skills_module/, and that is linked to an RStudio project (so you can just open with data_skills_module.Rproj).\nYou can have subdirectories to keep things organised, e.g. data/, exercises/, or assignemnt/, but all of these should be contained within the main directory.",
+    "crumbs": [
+      "Preliminaries",
+      "How each week works"
+    ]
+  },
+  {
+    "objectID": "00-04_how_to_use_this.html#recommendation-2-keep-your-files-organised",
+    "href": "00-04_how_to_use_this.html#recommendation-2-keep-your-files-organised",
+    "title": "How each week works",
+    "section": "Recommendation 2: Keep your files organised!",
+    "text": "Recommendation 2: Keep your files organised!\nI strongly recommend establishing a naming convention for your files. A file naming convention is simply a system for naming files in a way that describes what they contain and how they relate to other files.\nFile naming conventions help you stay organized and quickly identify your files. In a shared or collaborative group file-sharing setting, it will help others more easily navigate your work.\n\n\n\n\n\n\n\n“Documents” https://xkcd.com/1459/\n\n\nGenerally, I follow and recommend the Tidyverse style guide, and I encourage you to take a look through it, especially the first two parts about Files and Syntax\nThe basic rule of thumb is that file names should be meaningful. Avoid using special characters in file names—stick with numbers, letters, -, and _. DO NOT use spaces in file names.\nIdeally, good file names should:\n\nBe Machine Readable. Names should be easy to search, easy to filter, and easy to extract info from, e.g. by splitting. So names should avoid spaces, accented characters, and punctuation (other than _ or -)\nBe Human Readable. it should be easy to figure out what something is, based on its name\nPlay well with default ordering. Generally this means put something numeric first, use ISO 8601 date standard (YYYY-MM-DD), and pad numbers with zeros (e.g. order months from 01, 02, …, 12 not 1, 2, …)\n\n\n\n\n\n\n\n\n“ISO-8601” https://xkcd.com/1179/\n\n\nAnother rule that doesn’t often get mentioned is that when downloading or copying a file, especially a data file, it’s best to preserve the original name. This is for transparency and traceability down the line. You can rename copies or altered versions according to better conventions, and document this in your code, but it is also a very good idea to keep a totally unaltered original version.\nReally, these guidelines apply to all kinds of files, including data files, documents, etc. It never hurts to stay organized! You can find a more detailed discussion of these here.",
+    "crumbs": [
+      "Preliminaries",
+      "How each week works"
+    ]
+  },
+  {
+    "objectID": "weeks/week_01_intro.html",
+    "href": "weeks/week_01_intro.html",
+    "title": "Week 1",
+    "section": "",
+    "text": "Introduction to Data Skills, R, and Reproducibility\nThis week gives an orientation to data-oriented careers and to R itself, using RStudio Projects and a first minimal Quarto document from day one. Students are introduced to the reusable code template they’ll see all term, alongside a first prompt to think about data science as more than just a neutral or “objective” toolkit.",
+    "crumbs": [
+      "Week 1: Introduction"
+    ]
+  },
+  {
+    "objectID": "weeks/week_01_intro.html#introduction-to-data-skills-r-and-reproducibility",
+    "href": "weeks/week_01_intro.html#introduction-to-data-skills-r-and-reproducibility",
+    "title": "Week 1",
+    "section": "",
+    "text": "Primary reading\nWickham et al., R for Data Science (2e), Introduction, Ch. 2, 6, 28",
+    "crumbs": [
+      "Week 1: Introduction"
+    ]
+  },
+  {
+    "objectID": "weeks/week_01_intro.html#materials",
+    "href": "weeks/week_01_intro.html#materials",
+    "title": "Week 1",
+    "section": "Materials",
+    "text": "Materials\nThere are four files for this week:\n\nweek_01_prework.R: This is the preliminary set of exercises in an .R script to do before the workshop. Give it a try and see if you can get it to work. Just open it in RStudio and follow the instructions. We’ll cover it in class, so don’t worry if you have trouble at first!\nweek_01_workshop_guide.qmd: This is the basic Quarto document we’ll cover in the workshop.\nweek_01_workshop_exercises.qmd: A set of additional exercises to get you familiar with R and Quarto documents.\nweek_01_workshop_exercises_SOLUTIONS.qmd: Solutions to the exercises.\n\nYou can download these as a .zip file here:\n Download Week 1 files \n\nHow to unzip .zip files\n\nOn Windows\n\nFind the zipped folder on your computer.\nRight-click the folder.\nSelect Extract All... from the menu.\nChoose a location or keep the default folder.\nClick Extract\n\n\n\nOn Mac\n\nDouble-click the zipped file.\nYour Mac will automatically extract a new folder in the same location.",
+    "crumbs": [
+      "Week 1: Introduction"
+    ]
+  },
+  {
+    "objectID": "weeks/week_02_intro.html",
+    "href": "weeks/week_02_intro.html",
+    "title": "Week 2",
+    "section": "",
+    "text": "Working with tidy data\nThis week we’ll explore what “tidy” data means and why it matters for everything that follows. We also make data types (categorical, continuous, ordinal) explicit, since later visualisation weeks depend on students being able to name them.\nWe’ll also meet the recurring case-study database of song lyrics we’ll use to replicate the DeWall et al. (2011) study. You can download this file here:\nDownload dataset\nWe’ll discuss where it comes from more next week.",
+    "crumbs": [
+      "Week 2: Working with data"
+    ]
+  },
+  {
+    "objectID": "weeks/week_02_intro.html#working-with-tidy-data",
+    "href": "weeks/week_02_intro.html#working-with-tidy-data",
+    "title": "Week 2",
+    "section": "",
+    "text": "Primary reading\nWickham et al., R for Data Science (2e), Ch. 3, 5, 7",
+    "crumbs": [
+      "Week 2: Working with data"
+    ]
+  },
+  {
+    "objectID": "weeks/week_02_intro.html#materials",
+    "href": "weeks/week_02_intro.html#materials",
+    "title": "Week 2",
+    "section": "Materials",
+    "text": "Materials\nThere are four files for this week:\n\nweek_02_prework.qmd: The preliminary set of exercises to do before the workshop.\nweek_02_workshop_guide.qmd: This is the basic Quarto document we’ll cover in the workshop.\nweek_02_workshop_exercises.qmd: A set of additional exercises to get you familiar with R and Quarto documents.\nweek_02_workshop_exercises_SOLUTIONS.qmd: Solutions to the exercises.\n\nYou can download these as a .zip file here:\n Download Week 2 files \n\nHow to unzip .zip files\n\nOn Windows\n\nFind the zipped folder on your computer.\nRight-click the folder.\nSelect Extract All... from the menu.\nChoose a location or keep the default folder.\nClick Extract\n\n\n\nOn Mac\n\nDouble-click the zipped file.\nYour Mac will automatically extract a new folder in the same location.\n\n\n\n\n\nDeWall, C.N., Pond, R.S., Campbell, W.K., et al. (2011) Tuning in to psychological change: Linguistic markers of psychological traits and emotions over time in popular U.S. Song lyrics. Psychology of Aesthetics, Creativity, and the Arts, 5 (3): 200–207. doi:10.1037/a0023195.",
+    "crumbs": [
+      "Week 2: Working with data"
+    ]
+  },
+  {
+    "objectID": "weeks/week_03_intro.html",
+    "href": "weeks/week_03_intro.html",
+    "title": "Week 3",
+    "section": "",
+    "text": "Data Trustworthiness and Representativeness\nThis week digs into specific case studies, framing two distinct critical questions: was this data faked, and even if it’s real, who or what is missing from it? Students critique DeWall et al.’s (2011) song-lyrics study as a worked example of the second question, alongside documented real-world cases of the first.\nWe’ll also look at case-study database of song lyrics in more detail. You can download the dataset file here:\nDownload dataset\nThis dataset comes from the Kaggle repository here: https://www.kaggle.com/datasets/brianblakely/top-100-songs-and-lyrics-from-1959-to-2019",
+    "crumbs": [
+      "Week 3: Data trustworthiness"
+    ]
+  },
+  {
+    "objectID": "weeks/week_03_intro.html#data-trustworthiness-and-representativeness",
+    "href": "weeks/week_03_intro.html#data-trustworthiness-and-representativeness",
+    "title": "Week 3",
+    "section": "",
+    "text": "Primary readings\nDeWall, C.N., Pond, R.S., Campbell, W.K., et al. (2011) Tuning in to psychological change: Linguistic markers of psychological traits and emotions over time in popular U.S. song lyrics. Psychology of Aesthetics, Creativity, and the Arts, 5 (3): 200–207. doi:10.1037/a0023195.\nD’Ignazio & Klein, Data feminisms, Ch. 4 (“What Gets Counted Counts”)",
+    "crumbs": [
+      "Week 3: Data trustworthiness"
+    ]
+  },
+  {
+    "objectID": "weeks/week_03_intro.html#materials",
+    "href": "weeks/week_03_intro.html#materials",
+    "title": "Week 3",
+    "section": "Materials",
+    "text": "Materials\nThere are four files for this week:\n\nweek_03_prework.qmd: The preliminary set of exercises to do before the workshop.\nweek_03_workshop_guide.qmd: This is the basic Quarto document we’ll cover in the workshop.\nweek_03_workshop_exercises.qmd: A set of additional exercises to get you familiar with R and Quarto documents.\nweek_03_workshop_exercises_SOLUTIONS.qmd: Solutions to the exercises.\n\nYou can download these as a .zip file here:\n Download Week 2 files \n\nHow to unzip .zip files\n\nOn Windows\n\nFind the zipped folder on your computer.\nRight-click the folder.\nSelect Extract All... from the menu.\nChoose a location or keep the default folder.\nClick Extract\n\n\n\nOn Mac\n\nDouble-click the zipped file.\nYour Mac will automatically extract a new folder in the same location.\n\n\n\n\n\nDeWall, C.N., Pond, R.S., Campbell, W.K., et al. (2011) Tuning in to psychological change: Linguistic markers of psychological traits and emotions over time in popular U.S. Song lyrics. Psychology of Aesthetics, Creativity, and the Arts, 5 (3): 200–207. doi:10.1037/a0023195.",
+    "crumbs": [
+      "Week 3: Data trustworthiness"
+    ]
+  },
+  {
+    "objectID": "weeks/week_04_intro.html",
+    "href": "weeks/week_04_intro.html",
+    "title": "Week 4",
+    "section": "",
+    "text": "Visualisation I: ggplot2 and Plot Types\nAn introduction to the grammar of graphics through ggplot2, covering the most common plot types and when to use them. The seminar looks at strategies for presenting complex data honestly and clearly.\nYou can download the lyrics dataset here:\nDownload dataset",
+    "crumbs": [
+      "Week 4: Visualisation I"
+    ]
+  },
+  {
+    "objectID": "weeks/week_04_intro.html#visualisation-i-ggplot2-and-plot-types",
+    "href": "weeks/week_04_intro.html#visualisation-i-ggplot2-and-plot-types",
+    "title": "Week 4",
+    "section": "",
+    "text": "Primary readings\nHealy, K. (2019), Data Visualisation, Ch. 1: plot types, general orientation\nWickham et al., R for Data Science (2e), Ch. 1, 9",
+    "crumbs": [
+      "Week 4: Visualisation I"
+    ]
+  },
+  {
+    "objectID": "weeks/week_04_intro.html#materials",
+    "href": "weeks/week_04_intro.html#materials",
+    "title": "Week 4",
+    "section": "Materials",
+    "text": "Materials\nThere are four files for this week:\n\nweek_04_prework.qmd: The preliminary set of exercises to do before the workshop.\nweek_04_workshop_guide.qmd: This is the basic Quarto document we’ll cover in the workshop.\nweek_04_workshop_exercises.qmd: A set of additional exercises to get you familiar with R and Quarto documents.\nweek_04_workshop_exercises_SOLUTIONS.qmd: Solutions to the exercises.\n\nYou can download these as a .zip file here:\n\nHow to unzip .zip files\n\nOn Windows\n\nFind the zipped folder on your computer.\nRight-click the folder.\nSelect Extract All... from the menu.\nChoose a location or keep the default folder.\nClick Extract\n\n\n\nOn Mac\n\nDouble-click the zipped file.\nYour Mac will automatically extract a new folder in the same location.",
+    "crumbs": [
+      "Week 4: Visualisation I"
+    ]
+  },
+  {
+    "objectID": "weeks/week_05_intro.html",
+    "href": "weeks/week_05_intro.html",
+    "title": "Week 5",
+    "section": "",
+    "text": "Visualisation II: Refining Plots and Visual Processing\nBuilding on Week 4, students learn to refine a plot rather than settling on defaults and first attempts. The seminar covers the perceptual principles behind why some visual choices are more effective than others.\nYou can download the lyrics dataset here:\nDownload dataset",
+    "crumbs": [
+      "Week 5: Visualisation II"
+    ]
+  },
+  {
+    "objectID": "weeks/week_05_intro.html#visualisation-ii-refining-plots-and-visual-processing",
+    "href": "weeks/week_05_intro.html#visualisation-ii-refining-plots-and-visual-processing",
+    "title": "Week 5",
+    "section": "",
+    "text": "Primary readings\nHealy, K. (2019), Data Visualisation, Ch. 2: perceptual/visual processing principles\nKnaflic, C.N. (2015) Storytelling with data, Ch. 1–2: practical “fix this chart” companion",
+    "crumbs": [
+      "Week 5: Visualisation II"
+    ]
+  },
+  {
+    "objectID": "weeks/week_05_intro.html#materials",
+    "href": "weeks/week_05_intro.html#materials",
+    "title": "Week 5",
+    "section": "Materials",
+    "text": "Materials\nThere are four files for this week:\n\nweek_05_prework.qmd: The preliminary set of exercises to do before the workshop.\nweek_05_workshop_guide.qmd: This is the basic Quarto document we’ll cover in the workshop.\nweek_05_workshop_exercises.qmd: A set of additional exercises to get you familiar with R and Quarto documents.\nweek_05_workshop_exercises_SOLUTIONS.qmd: Solutions to the exercises.\n\nYou can download these as a .zip file here:\n\nHow to unzip .zip files\n\nOn Windows\n\nFind the zipped folder on your computer.\nRight-click the folder.\nSelect Extract All... from the menu.\nChoose a location or keep the default folder.\nClick Extract\n\n\n\nOn Mac\n\nDouble-click the zipped file.\nYour Mac will automatically extract a new folder in the same location.",
+    "crumbs": [
+      "Week 5: Visualisation II"
+    ]
+  },
+  {
+    "objectID": "weeks/week_07_intro.html",
+    "href": "weeks/week_07_intro.html",
+    "title": "Week 7",
+    "section": "",
+    "text": "Analysing Textual Data\nThis week we dig into text as data and explore some common techniques used in text mining: tokenisation, basic tagging, and a light touch of sentiment analysis using tidytext. The seminar considers some challenges to textual analysis and revisits the trustworthiness theme from Week 3, this time applied to AI-generated or synthetic text.\nYou can download the lyrics dataset here:\nDownload dataset",
+    "crumbs": [
+      "Week 7: Analysing textual data"
+    ]
+  },
+  {
+    "objectID": "weeks/week_07_intro.html#analysing-textual-data",
+    "href": "weeks/week_07_intro.html#analysing-textual-data",
+    "title": "Week 7",
+    "section": "",
+    "text": "Primary readings\nSilge, J. and Robinson, D. (2017) Text Mining with R, Ch. 1–2: tidy text and sentiment analysis.",
+    "crumbs": [
+      "Week 7: Analysing textual data"
+    ]
+  },
+  {
+    "objectID": "weeks/week_07_intro.html#materials",
+    "href": "weeks/week_07_intro.html#materials",
+    "title": "Week 7",
+    "section": "Materials",
+    "text": "Materials\nThere are four files for this week:\n\nweek_07_prework.qmd: The preliminary set of exercises to do before the workshop.\nweek_07_workshop_guide.qmd: This is the basic Quarto document we’ll cover in the workshop.\nweek_07_workshop_exercises.qmd: A set of additional exercises to get you familiar with R and Quarto documents.\nweek_07_workshop_exercises_SOLUTIONS.qmd: Solutions to the exercises.\n\nYou can download these as a .zip file here:",
+    "crumbs": [
+      "Week 7: Analysing textual data"
+    ]
+  },
+  {
+    "objectID": "weeks/week_07_intro.html#working-with-regular-expressions-regex",
+    "href": "weeks/week_07_intro.html#working-with-regular-expressions-regex",
+    "title": "Week 7",
+    "section": "Working with Regular Expressions (regex)",
+    "text": "Working with Regular Expressions (regex)\nRegular expressions (regex) are sequences of characters that form a search pattern. They are used to match strings of text, such as particular characters, words, or patterns of characters. Regular expressions are incredibly poweful and versatile and are used extensively when working with textual data, file names, etc.\nIf you want more practice getting the hang of regex basics, I recommend this online tutorial: https://regexone.com\nOnce you have the hang of them, I’ve found this site (https://regex101.com) to be a very useful sandbox for testing out patterns before you run them.",
+    "crumbs": [
+      "Week 7: Analysing textual data"
+    ]
+  },
+  {
+    "objectID": "weeks/week_08_intro.html",
+    "href": "weeks/week_08_intro.html",
+    "title": "Week 8",
+    "section": "",
+    "text": "Analysing Textual Data\nThis week extends the Quarto skills from Week 1 into full reports, presentations, and data repositories, rather than introducing reproducibility as a new idea from scratch. The seminar discusses why reproducibility matters at every stage of a project, not just at publication.\nYou can download the lyrics dataset here:\nDownload dataset",
+    "crumbs": [
+      "Week 8: Reproducibility"
+    ]
+  },
+  {
+    "objectID": "weeks/week_08_intro.html#analysing-textual-data",
+    "href": "weeks/week_08_intro.html#analysing-textual-data",
+    "title": "Week 8",
+    "section": "",
+    "text": "Primary readings\nWickham et al. (2023), Chapters 28 & 29\nBaumer et al. (2024), Appendix D",
+    "crumbs": [
+      "Week 8: Reproducibility"
+    ]
+  },
+  {
+    "objectID": "weeks/week_08_intro.html#materials",
+    "href": "weeks/week_08_intro.html#materials",
+    "title": "Week 8",
+    "section": "Materials",
+    "text": "Materials\nThere are four files for this week:\n\nweek_08_prework.qmd: The preliminary set of exercises to do before the workshop.\nweek_08_workshop_guide.qmd: This is the basic Quarto document we’ll cover in the workshop.\nweek_08_workshop_exercises.qmd: A set of additional exercises to get you familiar with R and Quarto documents.\nweek_08_workshop_exercises_SOLUTIONS.qmd: Solutions to the exercises.\n\nYou can download these as a .zip file here:",
+    "crumbs": [
+      "Week 8: Reproducibility"
+    ]
+  },
+  {
+    "objectID": "weeks/week_08_intro.html#more-on-quarto",
+    "href": "weeks/week_08_intro.html#more-on-quarto",
+    "title": "Week 8",
+    "section": "More on Quarto",
+    "text": "More on Quarto\nTBC…",
+    "crumbs": [
+      "Week 8: Reproducibility"
+    ]
+  },
+  {
+    "objectID": "weeks/week_09_intro.html",
+    "href": "weeks/week_09_intro.html",
+    "title": "Week 9",
+    "section": "",
+    "text": "Exploratory Data Analysis I\nThis week we talk about variable types, distributions, and basic descriptive statistics on the case-study dataset. The seminar considers how quantitative claims can be used and misused, optionally reprising trustworthiness through the lens of statistical manipulation.\nYou can download the lyrics dataset here:\nDownload dataset",
+    "crumbs": [
+      "Week 9: Exploratory data analysis I"
+    ]
+  },
+  {
+    "objectID": "weeks/week_09_intro.html#exploratory-data-analysis-i",
+    "href": "weeks/week_09_intro.html#exploratory-data-analysis-i",
+    "title": "Week 9",
+    "section": "",
+    "text": "Primary readings\nWheelan, C. (2013), Naked Statistics, Ch. 2–3",
+    "crumbs": [
+      "Week 9: Exploratory data analysis I"
+    ]
+  },
+  {
+    "objectID": "weeks/week_09_intro.html#materials",
+    "href": "weeks/week_09_intro.html#materials",
+    "title": "Week 9",
+    "section": "Materials",
+    "text": "Materials\nThere are four files for this week:\n\nweek_09_prework.qmd: The preliminary set of exercises to do before the workshop.\nweek_09_workshop_guide.qmd: This is the basic Quarto document we’ll cover in the workshop.\nweek_09_workshop_exercises.qmd: A set of additional exercises to get you familiar with R and Quarto documents.\nweek_09_workshop_exercises_SOLUTIONS.qmd: Solutions to the exercises.\n\nYou can download these as a .zip file here:",
+    "crumbs": [
+      "Week 9: Exploratory data analysis I"
+    ]
+  },
+  {
+    "objectID": "weeks/week_10_intro.html",
+    "href": "weeks/week_10_intro.html",
+    "title": "Week 10",
+    "section": "",
+    "text": "Exploratory Data Analysis II\nContinuing the theme of relationships among variables, this week is scoped specifically to geographic data and mapping in R. The seminar focuses on reading and critiquing maps as data displays in their own right.\nYou can download the lyrics dataset here:\nDownload dataset",
+    "crumbs": [
+      "Week 10: Exploratory data analysis II"
+    ]
+  },
+  {
+    "objectID": "weeks/week_10_intro.html#exploratory-data-analysis-ii",
+    "href": "weeks/week_10_intro.html#exploratory-data-analysis-ii",
+    "title": "Week 10",
+    "section": "",
+    "text": "Primary readings\nKabacoff, R. (2024), Modern Data Visualization with R, Ch. 7 https://rkabacoff.github.io/datavis/Maps.html",
+    "crumbs": [
+      "Week 10: Exploratory data analysis II"
+    ]
+  },
+  {
+    "objectID": "weeks/week_10_intro.html#materials",
+    "href": "weeks/week_10_intro.html#materials",
+    "title": "Week 10",
+    "section": "Materials",
+    "text": "Materials\nThere are four files for this week:\n\nweek_10_prework.qmd: The preliminary set of exercises to do before the workshop.\nweek_10_workshop_guide.qmd: This is the basic Quarto document we’ll cover in the workshop.\nweek_10_workshop_exercises.qmd: A set of additional exercises to get you familiar with R and Quarto documents.\nweek_10_workshop_exercises_SOLUTIONS.qmd: Solutions to the exercises.\n\nYou can download these as a .zip file here:",
+    "crumbs": [
+      "Week 10: Exploratory data analysis II"
+    ]
+  },
+  {
+    "objectID": "ai_coding_guidance_for_students.html",
+    "href": "ai_coding_guidance_for_students.html",
+    "title": "Using AI Tools to Learn Coding: Guidance for Students",
+    "section": "",
+    "text": "The workflow we use in this course\nAI coding assistants (Claude, ChatGPT, Copilot, and similar tools) can be a genuinely useful part of learning to code. They can also become a way of quietly avoiding the learning altogether. This page is about how to achieve the former without slipping into the latter.\nThe basic principle you should keep in mind is that using AI to get an answer is different from using AI to build understanding. If you can’t explain what a line of code does, or you’d be stuck without the AI open in another tab, the tool has done the learning for you rather than with you.\nLike it or not, AI is now widely used for every step of data analysis. So rather than banning AI tools or leaving their use unstructured, this course builds AI-assisted coding into the workflow deliberately, with a verification step you shouldn’t skip.\nThe basic AI-assisted coding process works like this:\nThis process mirrors something you’re already doing elsewhere in this and other course. Reading a graph or a text critically means checking a claim against the evidence rather than accepting it at face value. Checking AI-generated code against your own predictions is the same idea. But to make these predictions you have to understand what the code is doing.",
+    "crumbs": [
+      "AI guidance",
+      "Using AI Tools to Learn Coding: Guidance for Students"
+    ]
+  },
+  {
+    "objectID": "ai_coding_guidance_for_students.html#the-workflow-we-use-in-this-course",
+    "href": "ai_coding_guidance_for_students.html#the-workflow-we-use-in-this-course",
+    "title": "Using AI Tools to Learn Coding: Guidance for Students",
+    "section": "",
+    "text": "YOU write the prompt yourself. Describe what you want the code to do in your own words, based on your own understanding of the task. Don’t paste an assignment brief wholesale and ask for a solution.\nAI gives you code back. Fine to use AI here. This is the part it’s good at.\nYOU annotate/review every line in your own words. Before you run anything, go through the code line by line and write, in plain language, what each part is doing. If you can’t explain a line, that’s the signal to stop and think about that line specifically (or ask the AI to explain it).\nYOU predict the output before running it. What do you expect to see? What shape will the result take? This is the step people skip, and it’s the one that actually builds understanding. Predicting forces you to reason through the code rather than just read it.\nYOU run the code and check. Does the output match your prediction? If not, try to figure out why it didn’t work on your own before asking the AI to fix it for you. This is the most edifying part of the exercise.",
+    "crumbs": [
+      "AI guidance",
+      "Using AI Tools to Learn Coding: Guidance for Students"
+    ]
+  },
+  {
+    "objectID": "ai_coding_guidance_for_students.html#a-few-practical-norms",
+    "href": "ai_coding_guidance_for_students.html#a-few-practical-norms",
+    "title": "Using AI Tools to Learn Coding: Guidance for Students",
+    "section": "A few practical norms",
+    "text": "A few practical norms\n\nBe transparent about AI use where asked. If an assignment asks you to note where and how you used AI tools, do so honestly and specifically—“I used Claude to help debug a dplyr join error” is useful information; “used ChatGPT” is not.\nDon’t submit code you can’t explain. If you were asked to walk through what a line of your own submitted code does and you can’t, that’s a sign to revise your understanding of the code.\nUse AI to go deeper, not just to finish faster. “Explain why this uses group_by() before summarise(), and what would happen if I skipped it” teches you much more than simply saying, “fix this”.\nWhen AI-generated code and your prediction disagree, sit with that mismatch. That moment of confusion is usually where the actual learning happens. Try to understand why it happened before trying to fixing it.",
+    "crumbs": [
+      "AI guidance",
+      "Using AI Tools to Learn Coding: Guidance for Students"
+    ]
+  },
+  {
+    "objectID": "ai_coding_guidance_for_students.html#what-this-looks-like-in-practice",
+    "href": "ai_coding_guidance_for_students.html#what-this-looks-like-in-practice",
+    "title": "Using AI Tools to Learn Coding: Guidance for Students",
+    "section": "What this looks like in practice",
+    "text": "What this looks like in practice\n\nGood use of AI:\n\nAsking it to explain an error message, or what a specific function does, in plain language\nAsking “why doesn’t this work?” about code you wrote and got stuck on\nUsing it to generate a first-pass solution that you then annotate and test against your own prediction, per the workflow above\nAsking it to explain an unfamiliar tidyverse verb or ggplot2 argument you’ve encountered in a pre-work script\nUsing it to translate a general idea (“group by year and get the average”) into the right function name when you’re not sure what it’s called\n\n\n\nUses that undercut your own learning:\n\nPasting an assignment prompt in and submitting whatever comes back\nRunning AI-generated code without reading it, because, hey, it “worked”\nAsking for a fix without first trying to diagnose the error yourself\nUsing AI as a substitute for the annotated pre-work scripts and broken-code exercises, rather than alongside them. The point of such exercises is the struggle, and outsourcing that struggle removes the experiential learning and thinking they’re designed to give you\nTreating a working script as “done” without being able to say what would need to change to apply it to a different dataset\n\nBefore finishing with coding exercises that involved AI assistance, ask yourself:\n\nCould I explain every line of this to someone else?\nDid I predict the output before I ran it? Did I check whether I was right?\nCould I adapt this code to a slightly different dataset or question without going back to the AI?\n\nIf the answer to any of these is “no”, that’s worth fixing before you move on.",
+    "crumbs": [
+      "AI guidance",
+      "Using AI Tools to Learn Coding: Guidance for Students"
+    ]
+  },
+  {
+    "objectID": "ai_coding_guidance_for_students.html#why-this-matters-beyond-this-course",
+    "href": "ai_coding_guidance_for_students.html#why-this-matters-beyond-this-course",
+    "title": "Using AI Tools to Learn Coding: Guidance for Students",
+    "section": "Why this matters beyond this course",
+    "text": "Why this matters beyond this course\nEvery AI tool is trained on code with confidence, not necessarily correctness. It will produce plausible-looking R (or Python or whatever) code that uses the wrong function, mishandles missing values, or quietly changes the meaning of your analysis, and it will do so fluently, with no hesitation to flag that anything’s off. The only defence against this is being able to read and reason about code yourself. In a data skills context specifically, uncritically trusting AI-generated analysis code carries the same risks as uncritically trusting a fabricated dataset. In both cases the fix is the same: check the thing against something independent (other research, different data, common sense, …) before you rely on it.\nThis also matters for after the course. Employers and collaborators generally don’t care whether you used AI to write code—they care whether you can explain, debug, adapt, and ultimately trust it. The annotate–predict–check habit is what makes these possible.",
+    "crumbs": [
+      "AI guidance",
+      "Using AI Tools to Learn Coding: Guidance for Students"
+    ]
+  },
+  {
+    "objectID": "documenting_prompt_history.html",
+    "href": "documenting_prompt_history.html",
+    "title": "Documenting Your AI Prompt History",
+    "section": "",
+    "text": "My recommended default: keep your own running log\nIf you use generative AI to help with your code, the assessment brief asks you to append your actual prompt history—not a written summary of how you used AI, but the real record of what you asked and what it gave back. A prose summary is just another piece of writing, and it’s too easy to write one that sounds right without reflecting what actually happened. A raw log shows your actual working process, including the dead ends, the follow-up questions, and the places where you had to correct or redirect the tool. That’s what makes it useful evidence, and it’s also a genuinely useful thing to have if you need to remember later why a piece of code looks the way it does.\nThe core lesson is to capture it as you go, don’t try to reconstruct it afterwards. Most AI tools don’t make it easy to export a clean history after the fact, and some conversations get truncated, cleared, or deleted over time. The single easiest way to satisfy this requirement is to keep a running log yourself, updated in real time, rather than relying on the tool’s own export feature at the end.\nCreate one plain-text or Markdown file at the start of your project (e.g. ai-log.md) and add to it every time you use an AI tool. This works no matter which tool you’re using, doesn’t depend on export features that might change or disappear, and takes seconds per entry if you do it as you work rather than trying to remember afterwards.\nA simple template for each entry:\nKeep every entry, including the ones that didn’t work out. A log that only shows successful prompts looks curated rather than real, and the false starts are often the most informative part of a genuine working process anyway.",
+    "crumbs": [
+      "AI guidance",
+      "Documenting Your AI Prompt History"
+    ]
+  },
+  {
+    "objectID": "documenting_prompt_history.html#my-recommended-default-keep-your-own-running-log",
+    "href": "documenting_prompt_history.html#my-recommended-default-keep-your-own-running-log",
+    "title": "Documenting Your AI Prompt History",
+    "section": "",
+    "text": "## [date/time] — [tool name, e.g. Claude, ChatGPT, GitHub Copilot]\n\n**Prompt:**\n[your actual prompt, word for word]\n\n**Response (verbatim or full):**\n[what the tool gave you — the whole thing, not a paraphrase]\n\n**What I did with it:**\n[one line: kept as-is / edited before using / discarded and tried again / etc.]",
+    "crumbs": [
+      "AI guidance",
+      "Documenting Your AI Prompt History"
+    ]
+  },
+  {
+    "objectID": "documenting_prompt_history.html#tool-specific-export-options",
+    "href": "documenting_prompt_history.html#tool-specific-export-options",
+    "title": "Documenting Your AI Prompt History",
+    "section": "Tool-specific export options",
+    "text": "Tool-specific export options\nThese are useful as a backup or supplement to your own running log — check the current help pages for each tool, since interfaces change:\nChatGPT (web) - You can copy a full conversation thread directly from the page — select from the first message to the last and paste it into your log, including both your prompts and the assistant’s replies. - Under account/data settings there is usually a data export option, but this exports your entire account history as a large file, not a single clean conversation — only worth using if you need a fallback and don’t mind extracting the relevant part afterwards.\nClaude (claude.ai) - Conversations can usually be shared via a link, and the full thread can be copied directly from the page (select all the text in the conversation, including your prompts and Claude’s responses). - Account-level data export (if available under settings) covers everything in your account, similar caveat as above.\nGitHub Copilot / Copilot Chat (VS Code) - The Copilot Chat panel typically has an “export chat” command (check the command palette) that saves the current chat session as a file — use this at the end of each coding session rather than waiting until the whole project is done.\nClaude Code / other terminal-based AI coding tools - These often keep local session transcripts or logs on disk. Check the tool’s documentation for where these are stored, and copy the relevant sessions into your log or submit them as separate files alongside it.\nAny tool with no export option - Full-page screenshots (capturing the whole scrollback, not just what’s visible on screen) are an acceptable fallback. Take them as you go — screenshotting a whole project’s history at the end from memory is exactly the reconstruction problem this whole approach is meant to avoid.",
+    "crumbs": [
+      "AI guidance",
+      "Documenting Your AI Prompt History"
+    ]
+  },
+  {
+    "objectID": "documenting_prompt_history.html#what-counts-as-adequate-documentation",
+    "href": "documenting_prompt_history.html#what-counts-as-adequate-documentation",
+    "title": "Documenting Your AI Prompt History",
+    "section": "What counts as adequate documentation",
+    "text": "What counts as adequate documentation\n\nComplete, not selective. Include every prompt and response relevant to your code, not just the ones that produced clean results.\nVerbatim, not summarised. “I asked it to help clean the dataset” is a summary. The actual text of what you typed, and what came back, is the log.\nIn order. Keep entries chronological so the log reads as a real working session, not a curated highlight reel.\nMatches your code. If a marker can’t see any point in your log where you asked about, say, handling missing values, but your code clearly handles them in a specific way, that’s the kind of inconsistency the brief flags as a problem.",
+    "crumbs": [
+      "AI guidance",
+      "Documenting Your AI Prompt History"
+    ]
+  },
+  {
+    "objectID": "documenting_prompt_history.html#what-to-submit",
+    "href": "documenting_prompt_history.html#what-to-submit",
+    "title": "Documenting Your AI Prompt History",
+    "section": "What to submit",
+    "text": "What to submit\nAppend your log (or combined screenshots/exports) as a single file alongside your code — plain text, Markdown, or PDF are all fine. Name it clearly (e.g. ai-prompt-log.md or ai-prompt-log.pdf) so it’s easy to find. Remember: this appendix doesn’t count toward your word limit and isn’t separately graded — its job is just to make your disclosure checkable.\nIf you didn’t use any AI tools, you don’t need this file at all — just state that clearly in your submission as the brief requires.",
+    "crumbs": [
+      "AI guidance",
+      "Documenting Your AI Prompt History"
+    ]
+  },
+  {
+    "objectID": "documenting_prompt_history.html#a-quick-note-on-what-this-isnt",
+    "href": "documenting_prompt_history.html#a-quick-note-on-what-this-isnt",
+    "title": "Documenting Your AI Prompt History",
+    "section": "A quick note on what this isn’t",
+    "text": "A quick note on what this isn’t\nThis isn’t about proving you used AI as little as possible, or performing extra caution for its own sake. It’s the same habit as annotating your code in your own words: a record that shows you understand and can account for your own work, which is useful to you as much as to anyone marking it.",
+    "crumbs": [
+      "AI guidance",
+      "Documenting Your AI Prompt History"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "References",
+    "section": "",
+    "text": "DeWall, C.N., Pond, R.S., Campbell, W.K., et al. (2011) Tuning in to\npsychological change: Linguistic markers of psychological\ntraits and emotions over time in popular U.S.\nSong lyrics. Psychology of Aesthetics, Creativity, and the\nArts, 5 (3): 200–207. doi:10.1037/a0023195.",
+    "crumbs": [
+      "References"
+    ]
+  }
+]
