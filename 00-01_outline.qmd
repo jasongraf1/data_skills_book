@@ -1,0 +1,65 @@
+---
+editor: 
+  markdown: 
+    wrap: 72
+---
+
+# Weekly outline {.unnumbered}
+
+Here you can find a breakdown of the topics we'll cover each week.
+
+## Topic by week
+
+```{r}
+#| echo: false
+#| message: false
+
+library(reactable)
+library(htmltools)
+
+weekly <- readr::read_delim("weekly_outline.tsv", delim = "\t",
+                            col_types = "ccc")
+
+reactable(
+  weekly,
+  rownames = FALSE,
+  columns = list(
+    week = colDef(name = "Week", maxWidth = 80),
+    topic = colDef(name = "Topic",
+                   html = TRUE, cell = function(value) HTML(value)),
+    # description = colDef(name = "Overview"),
+    readings = colDef(
+      name = "Readings",
+      html = TRUE,
+      maxWidth = 240,
+      cell = function(value) HTML(value)
+    )
+  ),
+  defaultPageSize = 11,
+  highlight = TRUE,
+  wrap = TRUE,
+  bordered = TRUE,
+  striped = TRUE,
+  theme = reactableTheme(
+    headerStyle = list(fontWeight = 700)
+  )
+)
+```
+
+
+
+
+## Primary texts
+
+Many of these have freely available online versions, which I've provided links to.
+
+- Baumer, B.S., Kaplan, D.T. and Horton, N.J. (2024) *Modern data science with R*. 3nd edition. Milton: Chapman and Hall/CRC. Available at: <https://mdsr-book.github.io/mdsr3e/>.
+- Bergstrom, C.T. and West, J.D. (2021) *Calling bullshit: the art of skepticism in a data-driven world*. Random House Trade Paperback Edition. New York: Random House.
+- D’Ignazio, C. and Klein, L.F. (2020) *Data feminism*. Cambridge, Massachusetts London, England: The MIT Press. Available at: <https://data-feminism.mitpress.mit.edu>.
+- Healy, K. (2019) *Data visualization: a practical introduction*. Princeton NJ Oxford: Princeton University Press.
+- Kabacoff, R. (2024) *Modern data visualization with R*. Chapman & Hall/CRC the R series. First edition. Boca Raton London New York: CRC Press, Taylor & Francis Group. Available at: <https://rkabacoff.github.io/datavis/>
+- Knaflic, C.N. (2015) *Storytelling with data: a data visualization guide for business professionals*. Hoboken, New Jersey: Wiley.
+- Silge, J. and Robinson, D. (2017) *Text mining with R: a tidy approach*. First edition. Beijing; Boston: O’Reilly. (00351). Available at: <https://www.tidytextmining.com/>.
+- Spiegelhalter, D.J. (2020) *The art of statistics: learning from data*. Paperback edition. UK: Pelican Books.
+- Wheelan, C. (2013) Naked Statistics: Stripping the Dread from the Data. First Edition. New York London: W. W. Norton & Co.
+- Wickham, H., Çetinkaya-Rundel, M. and Grolemund, G. (2023) *R for data science*. 2nd edition. Beijing Boston Farnham Sebastopol Tokyo: O’Reilly. Available at: <https://r4ds.hadley.nz/>.

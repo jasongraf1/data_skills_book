@@ -1,0 +1,66 @@
+---
+filters:
+  - lightbox
+lightbox: auto
+---
+
+# How each week works {.unnumbered #sec-how-to-use}
+
+Every week follows the same four-part structure, designed to help you put your effort where it counts most.
+
+1. **Prework exercises (before class)**: These are short annotated scripts or fill-in-the-blank code. You'll run code, predict what it does, and check your understanding before the workshop. The idea is to avoid spending valuable class time on simple typing or easy tasks.
+2. **Workshop (2 hours in class)**: Here we build on what you practised, applying the week's concept to our running case-study dataset, among other things. Some workshop tasks are AI tasks, where you'll use an AI tool to write code and then check it yourself. This is hands-on, together, with support and guidance from me.
+3. **Post-workshop exercises (after the workshop)**: These are short follow-up tasks to consolidate what you did in the workshop, so the ideas have a chance to settle before moving on.
+4. **Seminar (1 hour in class)**: Code-free discussions of important ideas for each week. We'll consider things like where did this data come from, what can, and can't, it tell us, and how should it be communicated? This is where we step back and think critically about the work.
+
+In all these activities I want to encourage you to explore on your own first, then if that fails, try again! Before you look at the answer or ask for help, try pushing a bit further on your own first: tweak the code and see what breaks. When you get stuck, you can ask an AI tool to *explain* what's going wrong, but write and fix the code yourself unless the task is marked as an AI task (see @sec-using-ai). Struggling with a problem for a few minutes before you get unstuck is often where the real learning happens.
+
+:::{.callout-tip}
+## Practice matters!
+
+The **prework exercises are not busywork**. They are what makes the workshop actually useful. Coding is a skill you build through hands-on repetition, not by watching someone else do it. Think: can you learn a language without trying to speak it? Of course not. 
+
+The more of the "typing it out" you've already done before class, the more mental space you'll have in class for the parts that matter most: thinking critically about what the data shows, questioning it, and communicating it well. Skipping the prework doesn't save you time, it just pushes some easier parts into the classroom, leaving less time to get the most out of the discussion. 
+:::
+
+
+## Recommendation 1: Create a project working directory
+
+Each week's content can be found on the relevant week's page. I strongly recommend you keep all your files (code and data) in a single working directory that you name clearly, e.g. `data_skills_module/`, and that is linked to an RStudio project (so you can just open with `data_skills_module.Rproj`). 
+
+You can have subdirectories to keep things organised, e.g. `data/`, `exercises/`, or `assignemnt/`, but all of these should be contained *within* the main directory. 
+
+## Recommendation 2: Keep your files organised!
+
+I strongly recommend establishing a **naming convention for your files**. A file naming convention is simply a system for naming files in a way that describes what they contain and how they relate to other files.
+
+File naming conventions help you stay organized and quickly identify your files. In a shared or collaborative group file-sharing setting, it will help others more easily navigate your work.
+
+!["Documents" <https://xkcd.com/1459/>](_images/documents_2x.png){fig-align="left" width="50%"}
+
+
+Generally, I follow and recommend the [Tidyverse style guide](https://style.tidyverse.org/index.html), and I encourage you to take a look through it, especially the first two parts about [Files](https://style.tidyverse.org/files.html) and [Syntax](https://style.tidyverse.org/syntax.html)
+
+The basic rule of thumb is that **file names should be meaningful**. Avoid using special characters in file names---stick with numbers, letters, `-`, and `_`. DO NOT use spaces in file names.
+
+Ideally, good file names should:
+
+1. **Be Machine Readable.** Names should be easy to search, easy to filter, and easy to extract info from, e.g. by splitting. So names should **avoid** spaces, accented characters, and punctuation (other than `_` or `-`)
+2. **Be Human Readable.** it should be easy to figure out what something is, based on its name
+3. **Play well with default ordering**. Generally this means put something numeric first, use ISO 8601 date standard (`YYYY-MM-DD`), and pad numbers with zeros (e.g. order months from `01`, `02`, ..., `12` **not** `1`, `2`, ...)
+
+!["ISO-8601" <https://xkcd.com/1179/>](_images/iso_8601_2x.png){fig-align="left" width="50%"}
+
+Another rule that doesn't often get mentioned is that **when downloading or copying a file, especially a data file, it's best to** ***preserve the original name***. This is for transparency and traceability down the line. You can rename copies or altered versions according to better conventions, and document this in your code, but it is also a very good idea to keep a totally unaltered original version. 
+
+Really, these guidelines apply to all kinds of files, including data files, documents, etc. It never hurts to stay organized! You can find a more detailed discussion of these [here](https://annakrystalli.me/rrresearch/03_filenaming.html#1).
+
+
+
+
+
+
+
+
+
+

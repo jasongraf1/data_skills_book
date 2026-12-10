@@ -1,0 +1,59 @@
+---
+filters:
+  - lightbox
+lightbox: auto
+---
+
+# Anyone can learn to code! {.unnumbered #sec-anyone}
+
+I understand that programming (or 'coding') may feel intimidating if you are coming from a humanities background. Coding might feel like a foreign language, full of strange symbols and complex logic. And it should, because a programming language *is* a language---just a man-made one! But the fact is that you already have many skills that will translate into the world of programming, you just need to convince yourself that you can do it. 
+
+## Overcoming anxiety about coding
+
+Before we start though, it's worth acknowledging that **programming is not a natural thing to do**. Nor is it a superior form of knowledge or analysis, and it is not necessarily the best way to approach a given problem, even if many data analysts seem to be saying so. I'm not one of those who argue that coding is a necessary skill for every person, but I assume that if you're in this module, you are here to learn more about it!
+
+Miriam Posner, a professor of Digital Humanities and information studies at UCLA, wrote an [excellent blog post](https://miriamposner.com/blog/some-things-to-think-about-before-you-exhort-everyone-to-code/) about why people should think before they "exhort everyone to code". In her post, Posner discusses that certain kinds of people, like middle-class white men, are more likely to be exposed to programming languages at a young age and are less likely to experience sexism and racism while learning programming languages. Programming knowledge is (still) a highly gendered (and racialised) thing, she argues, and there is [lots](https://www.bbc.co.uk/news/technology-35559439) of [anecdotal](https://www.theguardian.com/technology/2016/feb/12/women-considered-better-coders-hide-gender-github) [evidence](https://dev.to/bytebodger/the-unbearable-whiteness-of-coding-5hcg) to support this. 
+
+!["How it works" <https://xkcd.com/385/>](_images/how_it_works.png){fig-align="left"}
+
+One of my aims in this course is to convince you that regardless of who you are or where you come from, *you can learn to code*. Coding is no different from any of the other skills you've acquired in life, such as learning to read and write, ride a bike or drive a car, play an instrument, speak another language, and so on. Some of these skills may have come to you more easily than others, but everyone makes mistakes in the beginning and no one ever becomes skilled at anything without a lot of time and effort. 
+
+#### Remember:
+
+- Coding is about **logical thinking and creativity** not advanced maths. You don't need to be a maths whiz---for most things you don't need maths at all!
+- **Everyone starts somewhere.** There's no shame in being a beginner! There are many supportive resources designed for people like you.
+- **Focus on the process.** Embrace the challenges, celebrate small victories, and don't be afraid to ask for help when you need it.
+- **Practice, practice, practice!**
+
+## Why learn a programming language?
+
+So programming may not be a natural or neutral skill, but it can be a very *useful* one. A few things even just a little bit of coding can do for you:
+
+- **Enhance Problem-Solving and Critical Thinking:** Coding exercises your analytical muscles by forcing you to break down large problems into smaller steps, identify patterns, and find creative solutions.
+- **Unlock New Ways to Express and Share Ideas:** Code can become a tool for creativity. Imagine building interactive projects that illustrate theoretical concepts, visualize information in new ways, or create digital tools to aid and communicate your work (like this book/site).
+- **Expand Research Possibilities:** Many humanities fields use digital methods and computational analysis. Basic programming skills can help you work with data, analyse texts at scale, and uncover hidden patterns.
+- **Help You Become a Better Communicator:** Learning the language of programming will help you communicate more effectively with others (students, colleagues, employers) and understand how technology shapes our world.
+- **Improve Efficiency:** Even basic coding knowledge can help you streamline tasks for more efficient organisation.
+- **Enable you to create fully** ***reproducible*** **workflows:** When you record the steps of your work in code, that code serves as a record of everything you have done and can then be used to replicate your work *exactly* as you originally did it. Reproducibility is a *big* issue particularly in the academic world. "Point-and-click" tools like Excel and many other applications do not record the actions you take, which makes it impossible for someone (including yourself) to know what exactly has been done.
+- **Boost Digital Literacy:** Understanding "how things work" behind the scenes is incredibly empowering. Coding gives you a peek into the inner workings of websites, apps, and digital tools you use daily.
+
+
+## Why learn R?
+
+When it comes to programming languages for data analysis, there are *a lot* of options out there. You'll find a lot of discussion online about "which language is better, Python or R or ..." I find these debates tiresome and particularly unhelpful to beginners. What really matters is that you just get started with *any* language, and develop the skills to work efficiently in that language. Once you have one language under your belt, adapting to another becomes much easier. Different languages have their (dis)advantages, and in time you can find one that works best for what you need.
+
+In this module, our main objective is to get you comfortable in the world of coding, and R is a very powerful, yet very friendly place to start, especially for those who have no background of computing. So, let's enjoy the journey of learning a simple yet flexible language for exploring data!
+
+My personal reasons for using R:
+
+- It's still the **best tool for for data visualization**
+- It was **designed for statistical analysis**, so has a massive suite of data science tools
+- It's code is (can be) very **readable**, especially with 'tidy' syntax
+
+:::{.callout-info}
+## But Python...
+
+It is true that Python is becoming more popular among dedicated data scientists and IT / NLP specialists. But in practice, there is not much you can do in Python that can't be done in R, and vice versa. Generally speaking, if you want to go into the industry and become a developer or programmer, you might be better off with Python (or another language like [Rust](https://www.rust-lang.org/)). Python also has better interfaces with modern Large Language Models and AI platforms, making it very attractive for folks wanting to utilise AI programmatically.  
+
+That said, if you are planning to continue on in academia, or in a role that focuses on communication with some data analysis, I would definitely recommend R.
+:::

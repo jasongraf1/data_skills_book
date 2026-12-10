@@ -1,0 +1,94 @@
+# Case study: Are pop lyrics getting more narcissistic? {.unnumbered #sec-case-study}
+
+[@dewall_tuning_2011] took the lyrics of the ten most popular US songs from each year between 1980 and 2007 (280 songs, 88,621 words) and ran them through LIWC, a commercial program that counts how many words in a text fall into pre-defined categories. They report that over time, songs used more first-person singular pronouns (I, me) and more 'angry and antisocial' words, and fewer first-person plural pronouns (we, us), social words and positive emotion words. They conclude that pop lyrics mirror a rise in narcissism and loneliness in American culture.
+
+The paper got wide media coverage, and it is a good example of a study that sounds convincing but becomes much less so once you ask basic questions about the data. It is also small and simple enough that we can check parts of it ourselves.
+
+## What we will do with it
+
+We return to this paper across the term. Each time, we look at it through the skills from that week:
+
+## The questions we will ask
+
+1. **Where did the data come from?**
+  - The paper says which songs were chosen (Billboard year-end Top 10), but where did the lyrics come from? Official sleeve notes, a lyrics website, someone transcribing by ear?
+  - Is there a list of the 280 songs anywhere? Could you rebuild their dataset?
+  - Why the top 10? What do the authors say, and is it a good reason?
+  - What does a ‘chart position’ actually measure, and did the way Billboard measured it stay the same from 1980 to 2007?
+2. **How did they wrangle the data?**
+  - What counts as a ‘word’? Is gonna one word or two? What about I’m, ooh, yeah yeah yeah?
+  - The lyrics were ‘spell-checked’ before analysis. What might that do to slang, dialect spellings or non-standard grammar? Would it affect some genres more than others?
+  - Is a chorus counted every time it is sung, or once? How would that change the percentages?
+  - Each song becomes a percentage. Does a 150-word song count the same as a 600-word song?
+3. **What is not in the data that might be important?**
+  - Who is the ‘I’ in a song? The singer, the songwriter, a character, the listener?
+  - Who wrote these songs, who bought them, and who never appears in the US top 10?
+  - What about tone, irony, melody and performance, which a word count cannot see?
+  - How was each song’s genre decided, and by whom?
+4. **How did they analyse the data?**
+  - LIWC uses a fixed dictionary that we cannot inspect. Which words are in the ‘anger and antisocial’ or ‘social’ categories? Can a word belong to more than one?
+  - How big are the effects? The paper reports p-values, but how much of the variation between songs does year actually explain?
+  - Several categories are mostly zeros. Does an average make sense for data like that?
+5. **How did they present their results?**
+  - Compare Figures 1–5 with Tables 1–5. Do the plotted values match the yearly averages in the tables?
+  - Look at the y-axes. Where do they start? What is the range? What units are they in? Could any of those values be real percentages?
+  - Why bin the years into five-year periods? What does that hide? (How many years are in the last bin?)
+  - Where are the individual songs, and where is the uncertainty?
+6. **What inferences did they draw? Are they reasonable?**
+  - The authors describe their results as providing ‘conclusive support’. Do the numbers justify that word?
+  - Can lyrics written by a few professional songwriters tell us about the psychology of a whole population?
+  - What other explanations could produce the same pattern (changes to the charts, the music industry, genre trends)?
+  - The study is built on the claim that narcissism rose over this period. Is that claim itself settled?
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Recommendation 1: Create a project working directory
+
+Each week's content can be found on the relevant week's page. I strongly recommend you keep all your files (code and data) in a single working directory that you name clearly, e.g. `data_skills_module/`, and that is linked to an RStudio project (so you can just open with `data_skills_module.Rproj`). 
+
+You can have subdirectories to keep things organised, e.g. `data/`, `exercises/`, or `assignemnt/`, but all of these should be contained *within* the main directory. 
+
+## Recommendation 2: Keep your files organised!
+
+I strongly recommend establishing a **naming convention for your files**. A file naming convention is simply a system for naming files in a way that describes what they contain and how they relate to other files.
+
+File naming conventions help you stay organized and quickly identify your files. In a shared or collaborative group file-sharing setting, it will help others more easily navigate your work.
+
+!["Documents" <https://xkcd.com/1459/>](_images/documents_2x.png){fig-align="left" width="50%"}
+
+
+Generally, I follow and recommend the [Tidyverse style guide](https://style.tidyverse.org/index.html), and I encourage you to take a look through it, especially the first two parts about [Files](https://style.tidyverse.org/files.html) and [Syntax](https://style.tidyverse.org/syntax.html)
+
+The basic rule of thumb is that **file names should be meaningful**. Avoid using special characters in file names---stick with numbers, letters, `-`, and `_`. DO NOT use spaces in file names.
+
+Ideally, good file names should:
+
+1. **Be Machine Readable.** Names should be easy to search, easy to filter, and easy to extract info from, e.g. by splitting. So names should **avoid** spaces, accented characters, and punctuation (other than `_` or `-`)
+2. **Be Human Readable.** it should be easy to figure out what something is, based on its name
+3. **Play well with default ordering**. Generally this means put something numeric first, use ISO 8601 date standard (`YYYY-MM-DD`), and pad numbers with zeros (e.g. order months from `01`, `02`, ..., `12` **not** `1`, `2`, ...)
+
+!["ISO-8601" <https://xkcd.com/1179/>](_images/iso_8601_2x.png){fig-align="left" width="50%"}
+
+Another rule that doesn't often get mentioned is that **when downloading or copying a file, especially a data file, it's best to** ***preserve the original name***. This is for transparency and traceability down the line. You can rename copies or altered versions according to better conventions, and document this in your code, but it is also a very good idea to keep a totally unaltered original version. 
+
+Really, these guidelines apply to all kinds of files, including data files, documents, etc. It never hurts to stay organized! You can find a more detailed discussion of these [here](https://annakrystalli.me/rrresearch/03_filenaming.html#1).
+
+
+
+
+
+
+
+
+
+
