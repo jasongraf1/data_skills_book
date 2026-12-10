@@ -4,6 +4,11 @@ filters:
 lightbox: auto
 ---
 
+```{r}
+#| include: false
+library(downloadthis)
+```
+
 # Setting up your system {.unnumbered #sec-installing-r}
 
 There are two key programs that must be installed: R and RStudio. These are **not the same thing**! R is a programming language that runs computations, while RStudio is an **integrated development environment (IDE)**, that is, an interface for working in R with many convenient features and tools.
@@ -126,7 +131,7 @@ Now you should be ready to go. But just in case, I've put together a script (wit
 - `{tidytext}`: a very useful package for working with text data
 - `{rmarkdown}`: crucial package for 'literate programming'
 
-{{< downloadthis ../weeks/week_00_setup/week_00_check_setup.R dname="week_00_check_setup" label="Download check script" type="primary", icon="bi bi-file-earmark-arrow-down" >}}
+{{< downloadthis weeks/week_00_check_setup.R dname="week_00_check_setup" label="Download check script" type="primary", icon="bi bi-file-earmark-arrow-down" >}}
 
 1. Download the R script `week_00_check_setup.R` above and put it somewhere you will remember 
 2. Open **RStudio** (not R), and open this file with "File > Open file..."
