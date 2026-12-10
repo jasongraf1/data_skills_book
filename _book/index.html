@@ -21,40 +21,6 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for syntax highlighting */
-pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { line-height: 1.25; }
-pre > code.sourceCode > span:empty { height: 1.2em; }
-.sourceCode { overflow: visible; }
-code.sourceCode > span { color: inherit; text-decoration: inherit; }
-div.sourceCode { margin: 1em 0; }
-pre.sourceCode { margin: 0; }
-@media screen {
-div.sourceCode { overflow: auto; }
-}
-@media print {
-pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
-}
-pre.numberSource code
-  { counter-reset: source-line 0; }
-pre.numberSource code > span
-  { position: relative; left: -4em; counter-increment: source-line; }
-pre.numberSource code > span > a:first-child::before
-  { content: counter(source-line);
-    position: relative; left: -1em; text-align: right; vertical-align: baseline;
-    border: none; display: inline-block;
-    -webkit-touch-callout: none; -webkit-user-select: none;
-    -khtml-user-select: none; -moz-user-select: none;
-    -ms-user-select: none; user-select: none;
-    padding: 0 4px; width: 4em;
-  }
-pre.numberSource { margin-left: 3em;  padding-left: 4px; }
-div.sourceCode
-  {   }
-@media screen {
-pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
-}
 </style>
 
 
@@ -105,7 +71,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   }
 }</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+
 <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,100;0,8..144,200;1,8..144,100;1,8..144,200&amp;family=Roboto+Slab:wght@100;200;300;400;500;600;700;800;900&amp;family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&amp;display=swap" rel="stylesheet">
 
 
@@ -174,6 +142,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <div class="sidebar-item-container"> 
   <a href="./00-02_anyone_can_code.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Anyone can learn to code!</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-02b_why_code.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Why learn a programming language?</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -264,13 +238,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./ai_coding_guidance_for_students.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Using AI Tools to Learn Coding: Guidance for Students</span></a>
+ <span class="menu-text">Using AI tools to learn coding</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./documenting_prompt_history.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Documenting Your AI Prompt History</span></a>
+ <span class="menu-text">Documenting your AI use</span></a>
   </div>
 </li>
       </ul>
@@ -322,7 +296,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">21 September, 2026</p>
+      <p class="date">10 December, 2026</p>
     </div>
   </div>
   
@@ -334,12 +308,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p><img src="_images/laptop_cat.jpg" title="Data Skills for the Digital World" class="quarto-cover-image img-fluid"></p>
-<div class="cell">
-<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(downloadthis)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-</div>
+
 <section id="welcome" class="level1 unnumbered">
-<h1 class="unnumbered">Welcome!</h1>
+<h1 class="unnumbered">Welcome!</h1><p><img src="_images/laptop_cat.jpg" title="Data Skills for the Digital World" class="quarto-cover-image img-fluid"></p>
 <p>This is the companion website to the module <a href="https://canvas.bham.ac.uk/courses/86911"><strong>LI Data Skills for the Digital World (39274)</strong></a> at the University of Birmingham for Spring semester 2026-27.</p>
 <p>This module will introduce you to quantitative, data-oriented methods that are increasingly common in the study of language and the humanities, with an emphasis on the development of practical skills for future work at university and beyond. Throughout the course, you’ll be introduced to the practical and critical skills you need to work confidently with quantitative data, regardless of your background. The module focuses on introducing data analysis and statistics in a way that is accessible to language and humanities students, and on getting you underway with analysis of your own data.</p>
 <p>In this module we will work with the <strong>R statistical programming environment</strong> (<a href="https://www.r-project.org/" class="uri">https://www.r-project.org/</a>), which is widely used in linguistics and other scientific fields, but you don’t need any prior coding or statistics experience, only your critical thinking skills. We start from first principles in R, and we keep the toolkit deliberately small and consistent throughout the term, so that once you’re comfortable with the basics you can focus your energy where it matters most: thinking carefully about what data can and can’t tell you.</p>

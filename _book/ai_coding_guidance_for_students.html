@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Using AI Tools to Learn Coding: Guidance for Students – Data Skills for the Digital World</title>
+<title>Using AI tools to learn coding – Data Skills for the Digital World</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -19,6 +19,40 @@ ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 </style>
 
@@ -71,7 +105,9 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+
 <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,100;0,8..144,200;1,8..144,100;1,8..144,200&amp;family=Roboto+Slab:wght@100;200;300;400;500;600;700;800;900&amp;family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&amp;display=swap" rel="stylesheet">
 
 
@@ -87,7 +123,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ai_coding_guidance_for_students.html">AI guidance</a></li><li class="breadcrumb-item"><a href="./ai_coding_guidance_for_students.html">Using AI Tools to Learn Coding: Guidance for Students</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ai_coding_guidance_for_students.html">AI guidance</a></li><li class="breadcrumb-item"><a href="./ai_coding_guidance_for_students.html">Using AI tools to learn coding</a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -140,6 +176,12 @@ ul.task-list li input[type="checkbox"] {
   <div class="sidebar-item-container"> 
   <a href="./00-02_anyone_can_code.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Anyone can learn to code!</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-02b_why_code.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Why learn a programming language?</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -230,13 +272,13 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./ai_coding_guidance_for_students.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Using AI Tools to Learn Coding: Guidance for Students</span></a>
+ <span class="menu-text">Using AI tools to learn coding</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./documenting_prompt_history.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Documenting Your AI Prompt History</span></a>
+ <span class="menu-text">Documenting your AI use</span></a>
   </div>
 </li>
       </ul>
@@ -257,19 +299,24 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Module Content</h2>
    
   <ul>
-  <li><a href="#the-workflow-we-use-in-this-course" id="toc-the-workflow-we-use-in-this-course" class="nav-link active" data-scroll-target="#the-workflow-we-use-in-this-course">The workflow we use in this course</a></li>
-  <li><a href="#a-few-practical-norms" id="toc-a-few-practical-norms" class="nav-link" data-scroll-target="#a-few-practical-norms">A few practical norms</a></li>
+  <li><a href="#when-to-use-ai-in-this-course" id="toc-when-to-use-ai-in-this-course" class="nav-link active" data-scroll-target="#when-to-use-ai-in-this-course">When to use AI in this course</a></li>
+  <li><a href="#the-ai-assisted-workflow" id="toc-the-ai-assisted-workflow" class="nav-link" data-scroll-target="#the-ai-assisted-workflow">The AI-assisted workflow</a>
+  <ul class="collapse">
+  <li><a href="#an-example" id="toc-an-example" class="nav-link" data-scroll-target="#an-example">An example</a></li>
+  </ul></li>
   <li><a href="#what-this-looks-like-in-practice" id="toc-what-this-looks-like-in-practice" class="nav-link" data-scroll-target="#what-this-looks-like-in-practice">What this looks like in practice</a></li>
-  <li><a href="#why-this-matters-beyond-this-course" id="toc-why-this-matters-beyond-this-course" class="nav-link" data-scroll-target="#why-this-matters-beyond-this-course">Why this matters beyond this course</a></li>
+  <li><a href="#before-you-move-on-ask-yourself" id="toc-before-you-move-on-ask-yourself" class="nav-link" data-scroll-target="#before-you-move-on-ask-yourself">Before you move on, ask yourself</a></li>
+  <li><a href="#why-this-matters" id="toc-why-this-matters" class="nav-link" data-scroll-target="#why-this-matters">Why this matters</a></li>
+  <li><a href="#sec-ai-setup" id="toc-sec-ai-setup" class="nav-link" data-scroll-target="#sec-ai-setup">Setting up</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ai_coding_guidance_for_students.html">AI guidance</a></li><li class="breadcrumb-item"><a href="./ai_coding_guidance_for_students.html">Using AI Tools to Learn Coding: Guidance for Students</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ai_coding_guidance_for_students.html">AI guidance</a></li><li class="breadcrumb-item"><a href="./ai_coding_guidance_for_students.html">Using AI tools to learn coding</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span id="ai-coding-guidance" class="quarto-section-identifier">Using AI Tools to Learn Coding: Guidance for Students</span></h1>
+<h1 class="title"><span id="sec-using-ai" class="quarto-section-identifier">Using AI tools to learn coding</span></h1>
 </div>
 
 
@@ -286,64 +333,98 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>AI coding assistants (Claude, ChatGPT, Copilot, and similar tools) can be a genuinely useful part of learning to code. They can also become a way of quietly avoiding the learning altogether. This page is about how to achieve the former without slipping into the latter.</p>
-<p>The basic principle you should keep in mind is that <strong>using AI to get an answer is different from using AI to build understanding</strong>. If you can’t explain what a line of code does, or you’d be stuck without the AI open in another tab, the tool has done the learning for you rather than with you.</p>
-<section id="the-workflow-we-use-in-this-course" class="level2">
-<h2 class="anchored" data-anchor-id="the-workflow-we-use-in-this-course">The workflow we use in this course</h2>
-<p>Like it or not, AI is now widely used for every step of data analysis. So rather than banning AI tools or leaving their use unstructured, this course builds AI-assisted coding into the workflow deliberately, with a verification step you shouldn’t skip.</p>
-<p>The basic AI-assisted coding process works like this:</p>
-<ol type="1">
-<li><strong>YOU write the prompt yourself.</strong> Describe what you want the code to do in your own words, based on your own understanding of the task. Don’t paste an assignment brief wholesale and ask for a solution.</li>
-<li><strong>AI gives you code back.</strong> Fine to use AI here. This is the part it’s good at.</li>
-<li><strong>YOU annotate/review every line in your own words.</strong> Before you run anything, go through the code line by line and write, in plain language, what each part is doing. If you can’t explain a line, that’s the signal to stop and think about <em>that line specifically</em> (or ask the AI to explain it).</li>
-<li><strong>YOU predict the output before running it.</strong> What do you expect to see? What shape will the result take? This is the step people skip, and it’s the one that actually builds understanding. Predicting forces you to reason through the code rather than just read it.</li>
-<li><strong>YOU run the code and check.</strong> Does the output match your prediction? If not, try to figure out why it didn’t work <em>on your own</em> before asking the AI to fix it for you. This is the most edifying part of the exercise.</li>
-</ol>
-<p>This process mirrors something you’re already doing elsewhere in this and other course. Reading a graph or a text critically means checking a claim against the evidence rather than accepting it at face value. Checking AI-generated code against your own predictions is the same idea. But to make these predictions you have to understand what the code is doing.</p>
-</section>
-<section id="a-few-practical-norms" class="level2">
-<h2 class="anchored" data-anchor-id="a-few-practical-norms">A few practical norms</h2>
+<p>AI coding assistants (Claude, ChatGPT, Copilot, and similar tools) can be a genuinely useful part of learning to code. They can also become a way of avoiding the learning altogether. This page is about how to do the first without slipping into the second.</p>
+<p>The key idea: <strong>using AI to get an answer is different from using AI to build understanding.</strong> If you can’t explain what a line of code does, or you’d be stuck without the AI open in another tab, the tool has done the learning <em>for</em> you rather than <em>with</em> you.</p>
+<section id="when-to-use-ai-in-this-course" class="level2">
+<h2 class="anchored" data-anchor-id="when-to-use-ai-in-this-course">When to use AI in this course</h2>
+<p>How you can use AI depends on the task:</p>
 <ul>
-<li><strong>Be transparent about AI use where asked.</strong> If an assignment asks you to note where and how you used AI tools, do so honestly and specifically—“I used Claude to help debug a <code>dplyr</code> join error” is useful information; “used ChatGPT” is not.</li>
-<li><strong>Don’t submit code you can’t explain.</strong> If you were asked to walk through what a line of your own submitted code does and you can’t, that’s a sign to revise your understanding of the code.</li>
-<li><strong>Use AI to go deeper, not just to finish faster.</strong> “Explain why this uses <code>group_by()</code> before <code>summarise()</code>, and what would happen if I skipped it” teches you much more than simply saying, “fix this”.</li>
-<li><strong>When AI-generated code and your prediction disagree, sit with that mismatch.</strong> That moment of confusion is usually where the actual learning happens. Try to understand why it happened before trying to fixing it.</li>
+<li><strong>Prework: AI to explain, not to write.</strong> Ask it what an error message means or what a function does, but write and fix the code yourself. The struggle <em>is</em> the exercise: getting stuck and working it out is how you learn to read code.</li>
+<li><strong>Workshop and homework tasks: follow the instructions.</strong> Tasks marked as AI tasks use the full workflow below. For everything else, use AI to explain, not to write.</li>
+<li><strong>Assessments: follow the assessment brief.</strong> You can use AI to help refine and troubleshoot code you’ve written, but not to write it for you. If you use AI, you’ll need to submit a record of it (see <span class="quarto-unresolved-ref">?sec-documenting-ai</span>).</li>
 </ul>
+</section>
+<section id="the-ai-assisted-workflow" class="level2">
+<h2 class="anchored" data-anchor-id="the-ai-assisted-workflow">The AI-assisted workflow</h2>
+<p>When you do use AI to write code, follow these five steps. The checking steps (3 to 5) are the ones that matter most.</p>
+<ol type="1">
+<li><strong>YOU write the prompt.</strong> Describe what you want in your own words. Don’t paste in an assignment brief and ask for a solution. Give the AI some context: say you’re using R and the tidyverse, name your data and its columns, and ask it to keep the code short. If the AI uses a package we haven’t used in class, ask it to use the tidyverse instead.</li>
+<li><strong>AI gives you code back.</strong> This is the part it’s good at.</li>
+<li><strong>YOU explain every line.</strong> Before running anything, write a comment (a line starting with <code>#</code>) above each line saying in plain words what it does. If you can’t explain a line, stop and focus on <em>that line</em> (it’s fine to ask the AI to explain it).</li>
+<li><strong>YOU predict the output.</strong> Before you run it, write down what you expect to see: a table? a plot? how many rows? This is the step people skip, and it’s the one that builds understanding.</li>
+<li><strong>YOU run the code and check.</strong> Does the result match your prediction? If not, spend about 10 minutes working out why before asking the AI. Read the error message, check the spelling of names, and run the code one line at a time. If you’re still stuck, ask the AI to <em>explain</em> the problem, not just fix it.</li>
+</ol>
+<section id="an-example" class="level3">
+<h3 class="anchored" data-anchor-id="an-example">An example</h3>
+<p>Suppose you want to know which artists appear most often in the songs dataset. You write this prompt:</p>
+<blockquote class="blockquote">
+<p><em>“I’m using R and the tidyverse. I have a data frame called songs with the columns Artist, Song Title, Year and Rank. I want the five artists with the most songs in the data. Keep the code short.”</em></p>
+</blockquote>
+<p>The AI returns four lines of code. You add a comment above each one in your own words:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># start with the songs data, then...</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>songs <span class="sc">|&gt;</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  <span class="co"># count the rows (songs) for each artist; the count goes in a column called n</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(Artist) <span class="sc">|&gt;</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  <span class="co"># sort so the biggest n is at the top</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">desc</span>(n)) <span class="sc">|&gt;</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>  <span class="co"># keep just the first five rows</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">head</span>(<span class="dv">5</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><strong>Your prediction:</strong> a small table with five rows and two columns, <code>Artist</code> and <code>n</code>. Artists with long careers should be near the top.</p>
+<p><strong>Your check:</strong> you run it and get the table you expected, with Madonna at the top. But while scrolling through the data you notice entries like “BLACKstreet feat. Dr.&nbsp;Dre” and “BLACKstreet (feat. Dr.&nbsp;Dre)”. The code counts these as different artists. It ran without errors, but it doesn’t quite answer your question. That’s exactly the kind of thing the checking steps are for.</p>
+</section>
 </section>
 <section id="what-this-looks-like-in-practice" class="level2">
 <h2 class="anchored" data-anchor-id="what-this-looks-like-in-practice">What this looks like in practice</h2>
-<section id="good-use-of-ai" class="level4">
-<h4 class="anchored" data-anchor-id="good-use-of-ai">Good use of AI:</h4>
+<p><strong>Good uses of AI:</strong></p>
 <ul>
-<li>Asking it to explain an error message, or what a specific function does, in plain language</li>
-<li>Asking “why doesn’t this work?” about code <em>you wrote</em> and got stuck on</li>
-<li>Using it to generate a first-pass solution that you then annotate and test against your own prediction, per the workflow above</li>
-<li>Asking it to explain an unfamiliar <code>tidyverse</code> verb or <code>ggplot2</code> argument you’ve encountered in a pre-work script</li>
-<li>Using it to translate a general idea (“group by year and get the average”) into the right function name when you’re not sure what it’s called</li>
+<li>Asking it to explain an error message, or what a function does, in plain language</li>
+<li>Asking “why doesn’t this work?” about code that <em>you</em> wrote and got stuck on</li>
+<li>Getting a first draft of some code (in an AI task) that you then explain line by line and check against your prediction</li>
+<li>Finding the right function when you know what you want to do but not what it’s called (“how do I get the average for each year?”)</li>
+<li>Going deeper: “what would happen if I removed this line?” teaches you more than “fix this”</li>
 </ul>
+<p><strong>Uses that undercut your own learning:</strong></p>
+<ul>
+<li>Pasting in an assignment brief and submitting whatever comes back</li>
+<li>Running AI code without reading it, because, hey, it “worked”</li>
+<li>Asking for a fix before trying to work out the problem yourself</li>
+<li>Asking AI to write or fix your code when the task doesn’t allow it (see above)</li>
+<li>Submitting code you couldn’t explain if someone asked you about it</li>
+</ul>
+<p><strong>Be transparent.</strong> If an assignment asks you to describe how you used AI, be specific. “I asked Claude to explain an error from <code>count()</code>” is useful; “used ChatGPT” is not.</p>
 </section>
-<section id="uses-that-undercut-your-own-learning" class="level4">
-<h4 class="anchored" data-anchor-id="uses-that-undercut-your-own-learning">Uses that undercut your own learning:</h4>
-<ul>
-<li>Pasting an assignment prompt in and submitting whatever comes back</li>
-<li>Running AI-generated code without reading it, because, hey, it “worked”</li>
-<li>Asking for a fix without first trying to diagnose the error yourself</li>
-<li>Using AI as a substitute for the annotated pre-work scripts and broken-code exercises, rather than alongside them. The point of such exercises is the struggle, and outsourcing that struggle removes the experiential learning and thinking they’re designed to give you</li>
-<li>Treating a working script as “done” without being able to say what would need to change to apply it to a different dataset</li>
-</ul>
-<p>Before finishing with coding exercises that involved AI assistance, ask yourself:</p>
+<section id="before-you-move-on-ask-yourself" class="level2">
+<h2 class="anchored" data-anchor-id="before-you-move-on-ask-yourself">Before you move on, ask yourself</h2>
 <ul>
 <li>Could I explain every line of this to someone else?</li>
-<li>Did I predict the output before I ran it? Did I check whether I was right?</li>
-<li>Could I adapt this code to a slightly different dataset or question without going back to the AI?</li>
+<li>Did I predict the output before I ran it, and check whether I was right?</li>
+<li>Could I change this code to work on a slightly different question or dataset without going back to the AI?</li>
 </ul>
-<p>If the answer to any of these is “no”, that’s worth fixing before you move on.</p>
+<p>If the answer to any of these is “no”, fix that before you move on.</p>
 </section>
+<section id="why-this-matters" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-matters">Why this matters</h2>
+<p>AI tools produce code that <em>sounds</em> confident whether or not it’s correct. They can use the wrong function, mishandle missing values, or quietly change what your analysis means, without any warning that something is off. Trusting AI code without checking it is like trusting a dataset without asking where it came from. In both cases the answer is the same: <strong>check it against something independent (your own prediction, the data itself, common sense) before you rely on it.</strong></p>
+<p>This matters after the course too. Employers and collaborators generally don’t care whether you used AI to write code. They care whether you can explain it, fix it, adapt it, and trust the result. The explain, predict, check habit is what makes that possible.</p>
 </section>
-<section id="why-this-matters-beyond-this-course" class="level2">
-<h2 class="anchored" data-anchor-id="why-this-matters-beyond-this-course">Why this matters beyond this course</h2>
-<p>Every AI tool is trained on code with confidence, not necessarily correctness. It will produce plausible-looking R (or Python or whatever) code that uses the wrong function, mishandles missing values, or quietly changes the meaning of your analysis, and it will do so fluently, with no hesitation to flag that anything’s off. The only defence against this is being able to read and reason about code yourself. In a data skills context specifically, uncritically trusting AI-generated analysis code carries the same risks as uncritically trusting a fabricated dataset. In both cases the fix is the same: <strong>check the thing against something independent (other research, different data, common sense, …) before you rely on it</strong>.</p>
-<p>This also matters for after the course. Employers and collaborators generally don’t care whether you used AI to write code—they care whether you can explain, debug, adapt, and ultimately <em>trust</em> it. The annotate–predict–check habit is what makes these possible.</p>
+<section id="sec-ai-setup" class="level2">
+<h2 class="anchored" data-anchor-id="sec-ai-setup">Setting up</h2>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Before Week 1
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li><strong>Choose your AI tool.</strong> [TO CONFIRM: name the university-approved tool here, if there is one.] Check that you can log in before the first workshop.</li>
+<li><strong>Leave RStudio’s built-in AI turned off.</strong> RStudio can show AI code suggestions as you type (GitHub Copilot, under <em>Tools &gt; Global Options &gt; Copilot</em>). It’s off by default; please leave it that way. Suggestions that appear as you type skip the explain, predict, check steps, and for the assessment they leave no record of your AI use.</li>
+</ol>
+</div>
+</div>
 
 
 </section>
@@ -917,8 +998,8 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./documenting_prompt_history.html" class="pagination-link" aria-label="Documenting Your AI Prompt History">
-        <span class="nav-page-text">Documenting Your AI Prompt History</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./documenting_prompt_history.html" class="pagination-link" aria-label="Documenting your AI use">
+        <span class="nav-page-text">Documenting your AI use</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

@@ -55,7 +55,7 @@
     "href": "00-01_outline.html#primary-texts",
     "title": "Weekly outline",
     "section": "Primary texts",
-    "text": "Primary texts\nMany of these have freely available online versions, which I’ve provided links to.\n\nBaumer, B.S., Kaplan, D.T. and Horton, N.J. (2024) Modern data science with R. 3nd edition. Milton: Chapman and Hall/CRC. Available at: https://mdsr-book.github.io/mdsr3e/.\nBergstrom, C.T. and West, J.D. (2021) Calling bullshit: the art of skepticism in a data-driven world. Random House Trade Paperback Edition. New York: Random House.\nD’Ignazio, C. and Klein, L.F. (2020) Data feminism. Cambridge, Massachusetts London, England: The MIT Press. Available at: https://data-feminism.mitpress.mit.edu.\nHealy, K. (2019) Data visualization: a practical introduction. Princeton NJ Oxford: Princeton University Press.\nKabacoff, R. (2024) Modern data visualization with R. Chapman & Hall/CRC the R series. First edition. Boca Raton London New York: CRC Press, Taylor & Francis Group. Available at: https://rkabacoff.github.io/datavis/\nKnaflic, C.N. (2015) Storytelling with data: a data visualization guide for business professionals. Hoboken, New Jersey: Wiley.\nSilge, J. and Robinson, D. (2017) Text mining with R: a tidy approach. First edition. Beijing; Boston: O’Reilly. (00351). Available at: https://www.tidytextmining.com/.\nWheelan, C. (2013) Naked Statistics: Stripping the Dread from the Data. First Edition. New York London: W. W. Norton & Co.\nWickham, H., Çetinkaya-Rundel, M. and Grolemund, G. (2023) R for data science. 2nd edition. Beijing Boston Farnham Sebastopol Tokyo: O’Reilly. Available at: https://r4ds.hadley.nz/.",
+    "text": "Primary texts\nMany of these have freely available online versions, which I’ve provided links to.\n\nBaumer, B.S., Kaplan, D.T. and Horton, N.J. (2024) Modern data science with R. 3nd edition. Milton: Chapman and Hall/CRC. Available at: https://mdsr-book.github.io/mdsr3e/.\nBergstrom, C.T. and West, J.D. (2021) Calling bullshit: the art of skepticism in a data-driven world. Random House Trade Paperback Edition. New York: Random House.\nD’Ignazio, C. and Klein, L.F. (2020) Data feminism. Cambridge, Massachusetts London, England: The MIT Press. Available at: https://data-feminism.mitpress.mit.edu.\nHealy, K. (2019) Data visualization: a practical introduction. Princeton NJ Oxford: Princeton University Press.\nKabacoff, R. (2024) Modern data visualization with R. Chapman & Hall/CRC the R series. First edition. Boca Raton London New York: CRC Press, Taylor & Francis Group. Available at: https://rkabacoff.github.io/datavis/\nKnaflic, C.N. (2015) Storytelling with data: a data visualization guide for business professionals. Hoboken, New Jersey: Wiley.\nSilge, J. and Robinson, D. (2017) Text mining with R: a tidy approach. First edition. Beijing; Boston: O’Reilly. (00351). Available at: https://www.tidytextmining.com/.\nSpiegelhalter, D.J. (2020) The art of statistics: learning from data. Paperback edition. UK: Pelican Books.\nWheelan, C. (2013) Naked Statistics: Stripping the Dread from the Data. First Edition. New York London: W. W. Norton & Co.\nWickham, H., Çetinkaya-Rundel, M. and Grolemund, G. (2023) R for data science. 2nd edition. Beijing Boston Farnham Sebastopol Tokyo: O’Reilly. Available at: https://r4ds.hadley.nz/.",
     "crumbs": [
       "Preliminaries",
       "Weekly outline"
@@ -165,7 +165,7 @@
     "href": "00-03_installing_r.html#sec-check-setup",
     "title": "Setting up your system",
     "section": "Check your setup!",
-    "text": "Check your setup!\nNow you should be ready to go. But just in case, I’ve put together a script (with help from Claude) to check your installation, and install the following key packages:\n\n{tidyverse}: the workhorse package for this module (more on this later)\n{janitor}: a great package for cleaning up dataframes\n{tidytext}: a very useful package for working with text data\n{rmarkdown}: crucial package for ‘literate programming’\n\n Download check script \n\nDownload the the R script Week_00_check_setup.R above and put it somewhere you will remember\nOpen RStudio (not R), and open this file with “File &gt; Open file…”\nLook in the Source pane and click the “Source” button in the upper right. This will execute the entire script in one go. You should see some output in the Console pane below as the script runs.\nIf you get an “ALL CHECKS PASSED” message, great. If not contact me and we can troubleshoot. if it runs successfully, you never need to run this again.",
+    "text": "Check your setup!\nNow you should be ready to go. But just in case, I’ve put together a script (with help from Claude) to check your installation, and install the following key packages:\n\n{tidyverse}: the workhorse package for this module (more on this later)\n{janitor}: a great package for cleaning up dataframes\n{tidytext}: a very useful package for working with text data\n{rmarkdown}: crucial package for ‘literate programming’\n\n Download check script \n\nDownload the R script week_00_check_setup.R above and put it somewhere you will remember\nOpen RStudio (not R), and open this file with “File &gt; Open file…”\nLook in the Source pane and click the “Source” button in the upper right. This will execute the entire script in one go. You should see some output in the Console pane below as the script runs.\nIf you get an “ALL CHECKS PASSED” message, great. If not contact me and we can troubleshoot. if it runs successfully, you never need to run this again.",
     "crumbs": [
       "Preliminaries",
       "Setting up your system"
@@ -176,7 +176,7 @@
     "href": "00-04_how_to_use_this.html",
     "title": "How each week works",
     "section": "",
-    "text": "Recommendation 1: Create a project working directory\nEvery week follows the same four-part structure, designed to help you put your effort where it counts most.\nIn all these activities I want to encourage you to explore on your own first, then if that fails, try again! Before you look at the answer or ask for help, try pushing a bit further on your own first: tweak the code, see what breaks, and use an AI tool (as outlined in our AI guidance) to troubleshoot when you get stuck. Struggling with a problem for a few minutes before you get unstuck is often where the real learning happens.\nEach week’s content can be found on the relevant week’s page. I strongly recommend you keep all your files (code and data) in a single working directory that you name clearly, e.g. data_skills_module/, and that is linked to an RStudio project (so you can just open with data_skills_module.Rproj).\nYou can have subdirectories to keep things organised, e.g. data/, exercises/, or assignemnt/, but all of these should be contained within the main directory.",
+    "text": "Recommendation 1: Create a project working directory\nEvery week follows the same four-part structure, designed to help you put your effort where it counts most.\nIn all these activities I want to encourage you to explore on your own first, then if that fails, try again! Before you look at the answer or ask for help, try pushing a bit further on your own first: tweak the code and see what breaks. When you get stuck, you can ask an AI tool to explain what’s going wrong, but write and fix the code yourself unless the task is marked as an AI task (see ?sec-using-ai). Struggling with a problem for a few minutes before you get unstuck is often where the real learning happens.\nEach week’s content can be found on the relevant week’s page. I strongly recommend you keep all your files (code and data) in a single working directory that you name clearly, e.g. data_skills_module/, and that is linked to an RStudio project (so you can just open with data_skills_module.Rproj).\nYou can have subdirectories to keep things organised, e.g. data/, exercises/, or assignemnt/, but all of these should be contained within the main directory.",
     "crumbs": [
       "Preliminaries",
       "How each week works"
@@ -486,12 +486,12 @@
   {
     "objectID": "ai_coding_guidance_for_students.html",
     "href": "ai_coding_guidance_for_students.html",
-    "title": "Using AI Tools to Learn Coding: Guidance for Students",
+    "title": "Using AI tools to learn coding",
     "section": "",
-    "text": "The workflow we use in this course\nAI coding assistants (Claude, ChatGPT, Copilot, and similar tools) can be a genuinely useful part of learning to code. They can also become a way of quietly avoiding the learning altogether. This page is about how to achieve the former without slipping into the latter.\nThe basic principle you should keep in mind is that using AI to get an answer is different from using AI to build understanding. If you can’t explain what a line of code does, or you’d be stuck without the AI open in another tab, the tool has done the learning for you rather than with you.\nLike it or not, AI is now widely used for every step of data analysis. So rather than banning AI tools or leaving their use unstructured, this course builds AI-assisted coding into the workflow deliberately, with a verification step you shouldn’t skip.\nThe basic AI-assisted coding process works like this:\nThis process mirrors something you’re already doing elsewhere in this and other course. Reading a graph or a text critically means checking a claim against the evidence rather than accepting it at face value. Checking AI-generated code against your own predictions is the same idea. But to make these predictions you have to understand what the code is doing.",
+    "text": "When to use AI in this course\nAI coding assistants (Claude, ChatGPT, Copilot, and similar tools) can be a genuinely useful part of learning to code. They can also become a way of avoiding the learning altogether. This page is about how to do the first without slipping into the second.\nThe key idea: using AI to get an answer is different from using AI to build understanding. If you can’t explain what a line of code does, or you’d be stuck without the AI open in another tab, the tool has done the learning for you rather than with you.\nHow you can use AI depends on the task:",
     "crumbs": [
       "AI guidance",
-      "Using AI Tools to Learn Coding: Guidance for Students"
+      "Using AI tools to learn coding"
     ]
   },
   {
@@ -519,12 +519,12 @@
   {
     "objectID": "ai_coding_guidance_for_students.html#what-this-looks-like-in-practice",
     "href": "ai_coding_guidance_for_students.html#what-this-looks-like-in-practice",
-    "title": "Using AI Tools to Learn Coding: Guidance for Students",
+    "title": "Using AI tools to learn coding",
     "section": "What this looks like in practice",
-    "text": "What this looks like in practice\n\nGood use of AI:\n\nAsking it to explain an error message, or what a specific function does, in plain language\nAsking “why doesn’t this work?” about code you wrote and got stuck on\nUsing it to generate a first-pass solution that you then annotate and test against your own prediction, per the workflow above\nAsking it to explain an unfamiliar tidyverse verb or ggplot2 argument you’ve encountered in a pre-work script\nUsing it to translate a general idea (“group by year and get the average”) into the right function name when you’re not sure what it’s called\n\n\n\nUses that undercut your own learning:\n\nPasting an assignment prompt in and submitting whatever comes back\nRunning AI-generated code without reading it, because, hey, it “worked”\nAsking for a fix without first trying to diagnose the error yourself\nUsing AI as a substitute for the annotated pre-work scripts and broken-code exercises, rather than alongside them. The point of such exercises is the struggle, and outsourcing that struggle removes the experiential learning and thinking they’re designed to give you\nTreating a working script as “done” without being able to say what would need to change to apply it to a different dataset\n\nBefore finishing with coding exercises that involved AI assistance, ask yourself:\n\nCould I explain every line of this to someone else?\nDid I predict the output before I ran it? Did I check whether I was right?\nCould I adapt this code to a slightly different dataset or question without going back to the AI?\n\nIf the answer to any of these is “no”, that’s worth fixing before you move on.",
+    "text": "What this looks like in practice\nGood uses of AI:\n\nAsking it to explain an error message, or what a function does, in plain language\nAsking “why doesn’t this work?” about code that you wrote and got stuck on\nGetting a first draft of some code (in an AI task) that you then explain line by line and check against your prediction\nFinding the right function when you know what you want to do but not what it’s called (“how do I get the average for each year?”)\nGoing deeper: “what would happen if I removed this line?” teaches you more than “fix this”\n\nUses that undercut your own learning:\n\nPasting in an assignment brief and submitting whatever comes back\nRunning AI code without reading it, because, hey, it “worked”\nAsking for a fix before trying to work out the problem yourself\nAsking AI to write or fix your code when the task doesn’t allow it (see above)\nSubmitting code you couldn’t explain if someone asked you about it\n\nBe transparent. If an assignment asks you to describe how you used AI, be specific. “I asked Claude to explain an error from count()” is useful; “used ChatGPT” is not.",
     "crumbs": [
       "AI guidance",
-      "Using AI Tools to Learn Coding: Guidance for Students"
+      "Using AI tools to learn coding"
     ]
   },
   {
@@ -612,6 +612,94 @@
     "text": "DeWall, C.N., Pond, R.S., Campbell, W.K., et al. (2011) Tuning in to\npsychological change: Linguistic markers of psychological\ntraits and emotions over time in popular U.S.\nSong lyrics. Psychology of Aesthetics, Creativity, and the\nArts, 5 (3): 200–207. doi:10.1037/a0023195.",
     "crumbs": [
       "References"
+    ]
+  },
+  {
+    "objectID": "00-02b_why_code.html",
+    "href": "00-02b_why_code.html",
+    "title": "1  Why learn a programming language?",
+    "section": "",
+    "text": "1.1 Why learn R?\nSo programming may not be a natural or neutral skill, but it can be a very useful one. A few things even just a little bit of coding can do for you:\nWhen it comes to programming languages for data analysis, there are a lot of options out there. You’ll find a lot of discussion online about “which language is better, Python or R or …” I find these debates tiresome and particularly unhelpful to beginners. What really matters is that you just get started with any language, and develop the skills to work efficiently in that language. Once you have one language under your belt, adapting to another becomes much easier. Different languages have their (dis)advantages, and in time you can find one that works best for what you need.\nIn this module, our main objective is to get you comfortable in the world of coding, and R is a very powerful, yet very friendly place to start, especially for those who have no background of computing. So, let’s enjoy the journey of learning a simple yet flexible language for exploring data!\nMy personal reasons for using R:",
+    "crumbs": [
+      "Preliminaries",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Why learn a programming language?</span>"
+    ]
+  },
+  {
+    "objectID": "00-02b_why_code.html#why-learn-r",
+    "href": "00-02b_why_code.html#why-learn-r",
+    "title": "1  Why learn a programming language?",
+    "section": "",
+    "text": "It’s still the best tool for for data visualization\nIt was designed for statistical analysis, so has a massive suite of data science tools\nIt’s code is (can be) very readable, especially with ‘tidy’ syntax",
+    "crumbs": [
+      "Preliminaries",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Why learn a programming language?</span>"
+    ]
+  },
+  {
+    "objectID": "00-02b_why_code.html#but-python",
+    "href": "00-02b_why_code.html#but-python",
+    "title": "1  Why learn a programming language?",
+    "section": "1.2 But Python…",
+    "text": "1.2 But Python…\nIt is true that Python is becoming more popular among dedicated data scientists and IT / NLP specialists. But in practice, there is not much you can do in Python that can’t be done in R, and vice versa. Generally speaking, if you want to go into the industry and become a developer or programmer, you might be better off with Python (or another language like Rust). Python also has better interfaces with modern Large Language Models and AI platforms, making it very attractive for folks wanting to utilise AI programmatically.\nThat said, if you are planning to continue on in academia, or in a role that focuses on communication with some data analysis, I would definitely recommend R.",
+    "crumbs": [
+      "Preliminaries",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Why learn a programming language?</span>"
+    ]
+  },
+  {
+    "objectID": "ai_coding_guidance_for_students.html#when-to-use-ai-in-this-course",
+    "href": "ai_coding_guidance_for_students.html#when-to-use-ai-in-this-course",
+    "title": "Using AI tools to learn coding",
+    "section": "",
+    "text": "Prework: AI to explain, not to write. Ask it what an error message means or what a function does, but write and fix the code yourself. The struggle is the exercise: getting stuck and working it out is how you learn to read code.\nWorkshop and homework tasks: follow the instructions. Tasks marked as AI tasks use the full workflow below. For everything else, use AI to explain, not to write.\nAssessments: follow the assessment brief. You can use AI to help refine and troubleshoot code you’ve written, but not to write it for you. If you use AI, you’ll need to submit a record of it (see ?sec-documenting-ai).",
+    "crumbs": [
+      "AI guidance",
+      "Using AI tools to learn coding"
+    ]
+  },
+  {
+    "objectID": "ai_coding_guidance_for_students.html#the-ai-assisted-workflow",
+    "href": "ai_coding_guidance_for_students.html#the-ai-assisted-workflow",
+    "title": "Using AI tools to learn coding",
+    "section": "The AI-assisted workflow",
+    "text": "The AI-assisted workflow\nWhen you do use AI to write code, follow these five steps. The checking steps (3 to 5) are the ones that matter most.\n\nYOU write the prompt. Describe what you want in your own words. Don’t paste in an assignment brief and ask for a solution. Give the AI some context: say you’re using R and the tidyverse, name your data and its columns, and ask it to keep the code short. If the AI uses a package we haven’t used in class, ask it to use the tidyverse instead.\nAI gives you code back. This is the part it’s good at.\nYOU explain every line. Before running anything, write a comment (a line starting with #) above each line saying in plain words what it does. If you can’t explain a line, stop and focus on that line (it’s fine to ask the AI to explain it).\nYOU predict the output. Before you run it, write down what you expect to see: a table? a plot? how many rows? This is the step people skip, and it’s the one that builds understanding.\nYOU run the code and check. Does the result match your prediction? If not, spend about 10 minutes working out why before asking the AI. Read the error message, check the spelling of names, and run the code one line at a time. If you’re still stuck, ask the AI to explain the problem, not just fix it.\n\n\nAn example\nSuppose you want to know which artists appear most often in the songs dataset. You write this prompt:\n\n“I’m using R and the tidyverse. I have a data frame called songs with the columns Artist, Song Title, Year and Rank. I want the five artists with the most songs in the data. Keep the code short.”\n\nThe AI returns four lines of code. You add a comment above each one in your own words:\n# start with the songs data, then...\nsongs |&gt;\n  # count the rows (songs) for each artist; the count goes in a column called n\n  count(Artist) |&gt;\n  # sort so the biggest n is at the top\n  arrange(desc(n)) |&gt;\n  # keep just the first five rows\n  head(5)\nYour prediction: a small table with five rows and two columns, Artist and n. Artists with long careers should be near the top.\nYour check: you run it and get the table you expected, with Madonna at the top. But while scrolling through the data you notice entries like “BLACKstreet feat. Dr. Dre” and “BLACKstreet (feat. Dr. Dre)”. The code counts these as different artists. It ran without errors, but it doesn’t quite answer your question. That’s exactly the kind of thing the checking steps are for.",
+    "crumbs": [
+      "AI guidance",
+      "Using AI tools to learn coding"
+    ]
+  },
+  {
+    "objectID": "ai_coding_guidance_for_students.html#before-you-move-on-ask-yourself",
+    "href": "ai_coding_guidance_for_students.html#before-you-move-on-ask-yourself",
+    "title": "Using AI tools to learn coding",
+    "section": "Before you move on, ask yourself",
+    "text": "Before you move on, ask yourself\n\nCould I explain every line of this to someone else?\nDid I predict the output before I ran it, and check whether I was right?\nCould I change this code to work on a slightly different question or dataset without going back to the AI?\n\nIf the answer to any of these is “no”, fix that before you move on.",
+    "crumbs": [
+      "AI guidance",
+      "Using AI tools to learn coding"
+    ]
+  },
+  {
+    "objectID": "ai_coding_guidance_for_students.html#why-this-matters",
+    "href": "ai_coding_guidance_for_students.html#why-this-matters",
+    "title": "Using AI tools to learn coding",
+    "section": "Why this matters",
+    "text": "Why this matters\nAI tools produce code that sounds confident whether or not it’s correct. They can use the wrong function, mishandle missing values, or quietly change what your analysis means, without any warning that something is off. Trusting AI code without checking it is like trusting a dataset without asking where it came from. In both cases the answer is the same: check it against something independent (your own prediction, the data itself, common sense) before you rely on it.\nThis matters after the course too. Employers and collaborators generally don’t care whether you used AI to write code. They care whether you can explain it, fix it, adapt it, and trust the result. The explain, predict, check habit is what makes that possible.",
+    "crumbs": [
+      "AI guidance",
+      "Using AI tools to learn coding"
+    ]
+  },
+  {
+    "objectID": "ai_coding_guidance_for_students.html#sec-ai-setup",
+    "href": "ai_coding_guidance_for_students.html#sec-ai-setup",
+    "title": "Using AI tools to learn coding",
+    "section": "Setting up",
+    "text": "Setting up\n\n\n\n\n\n\nBefore Week 1\n\n\n\n\nChoose your AI tool. [TO CONFIRM: name the university-approved tool here, if there is one.] Check that you can log in before the first workshop.\nLeave RStudio’s built-in AI turned off. RStudio can show AI code suggestions as you type (GitHub Copilot, under Tools &gt; Global Options &gt; Copilot). It’s off by default; please leave it that way. Suggestions that appear as you type skip the explain, predict, check steps, and for the assessment they leave no record of your AI use.",
+    "crumbs": [
+      "AI guidance",
+      "Using AI tools to learn coding"
     ]
   }
 ]
