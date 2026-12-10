@@ -19,8 +19,14 @@ book:
       chapters:
       - 00-01_outline.qmd
       - 00-02_anyone_can_code.qmd
-      - 00-03_installing_r.qmd
+      - 00-02b_why_code.qmd
       - 00-04_how_to_use_this.qmd
+    - part: "AI guidance"
+      chapters:
+      - ai_coding_guidance_for_students.qmd
+      - documenting_prompt_history.qmd
+    - href: weeks/00-03_installing_r.qmd
+      text: "Week 1: Introduction"
     - href: weeks/week_01_intro.qmd
       text: "Week 1: Introduction"
       # chapters:
@@ -45,10 +51,6 @@ book:
     - text: "Week 10: Exploratory data analysis II"
       href: weeks/week_10_intro.qmd
     - part: "Week 11: Wrapping up"
-    - part: "AI guidance"
-      chapters:
-      - ai_coding_guidance_for_students.qmd
-      - documenting_prompt_history.qmd
     - references.qmd
 
 bibliography: [references.bib, data_skills_refs.bib]
