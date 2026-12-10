@@ -1,0 +1,89 @@
+# Using AI tools to learn coding {.unnumbered #sec-using-ai}
+
+AI coding assistants (Claude, ChatGPT, Copilot, and similar tools) can be a genuinely useful part of learning to code. They can also become a way of avoiding the learning altogether. This page is about how to do the first without slipping into the second.
+
+The key idea: **using AI to get an answer is different from using AI to build understanding.** If you can't explain what a line of code does, or you'd be stuck without the AI open in another tab, the tool has done the learning *for* you rather than *with* you.
+
+## When to use AI in this course
+
+How you can use AI depends on the task:
+
+- **Prework: AI to explain, not to write.** Ask it what an error message means or what a function does, but write and fix the code yourself. The struggle *is* the exercise: getting stuck and working it out is how you learn to read code.
+- **Workshop and homework tasks: follow the instructions.** Tasks marked as AI tasks use the full workflow below. For everything else, use AI to explain, not to write.
+- **Assessments: follow the assessment brief.** You can use AI to help refine and troubleshoot code you've written, but not to write it for you. If you use AI, you'll need to submit a record of it (see @sec-documenting-ai).
+
+## The AI-assisted workflow
+
+When you do use AI to write code, follow these five steps. The checking steps (3 to 5) are the ones that matter most.
+
+1. **YOU write the prompt.** Describe what you want in your own words. Don't paste in an assignment brief and ask for a solution. Give the AI some context: say you're using R and the tidyverse, name your data and its columns, and ask it to keep the code short. If the AI uses a package we haven't used in class, ask it to use the tidyverse instead.
+2. **AI gives you code back.** This is the part it's good at.
+3. **YOU explain every line.** Before running anything, write a comment (a line starting with `#`) above each line saying in plain words what it does. If you can't explain a line, stop and focus on *that line* (it's fine to ask the AI to explain it).
+4. **YOU predict the output.** Before you run it, write down what you expect to see: a table? a plot? how many rows? This is the step people skip, and it's the one that builds understanding.
+5. **YOU run the code and check.** Does the result match your prediction? If not, spend about 10 minutes working out why before asking the AI. Read the error message, check the spelling of names, and run the code one line at a time. If you're still stuck, ask the AI to *explain* the problem, not just fix it.
+
+### An example
+
+Suppose you want to know which artists appear most often in the songs dataset. You write this prompt:
+
+> *"I'm using R and the tidyverse. I have a data frame called songs with the columns Artist, Song Title, Year and Rank. I want the five artists with the most songs in the data. Keep the code short."*
+
+The AI returns four lines of code. You add a comment above each one in your own words:
+
+```r
+# start with the songs data, then...
+songs |>
+  # count the rows (songs) for each artist; the count goes in a column called n
+  count(Artist) |>
+  # sort so the biggest n is at the top
+  arrange(desc(n)) |>
+  # keep just the first five rows
+  head(5)
+```
+
+**Your prediction:** a small table with five rows and two columns, `Artist` and `n`. Artists with long careers should be near the top.
+
+**Your check:** you run it and get the table you expected, with Madonna at the top. But while scrolling through the data you notice entries like "BLACKstreet feat. Dr. Dre" and "BLACKstreet (feat. Dr. Dre)". The code counts these as different artists. It ran without errors, but it doesn't quite answer your question. That's exactly the kind of thing the checking steps are for.
+
+## What this looks like in practice
+
+**Good uses of AI:**
+
+- Asking it to explain an error message, or what a function does, in plain language
+- Asking "why doesn't this work?" about code that *you* wrote and got stuck on
+- Getting a first draft of some code (in an AI task) that you then explain line by line and check against your prediction
+- Finding the right function when you know what you want to do but not what it's called ("how do I get the average for each year?")
+- Going deeper: "what would happen if I removed this line?" teaches you more than "fix this"
+
+**Uses that undercut your own learning:**
+
+- Pasting in an assignment brief and submitting whatever comes back
+- Running AI code without reading it, because, hey, it "worked"
+- Asking for a fix before trying to work out the problem yourself
+- Asking AI to write or fix your code when the task doesn't allow it (see above)
+- Submitting code you couldn't explain if someone asked you about it
+
+**Be transparent.** If an assignment asks you to describe how you used AI, be specific. "I asked Claude to explain an error from `count()`" is useful; "used ChatGPT" is not.
+
+## Before you move on, ask yourself
+
+- Could I explain every line of this to someone else?
+- Did I predict the output before I ran it, and check whether I was right?
+- Could I change this code to work on a slightly different question or dataset without going back to the AI?
+
+If the answer to any of these is "no", fix that before you move on.
+
+## Why this matters
+
+AI tools produce code that *sounds* confident whether or not it's correct. They can use the wrong function, mishandle missing values, or quietly change what your analysis means, without any warning that something is off. Trusting AI code without checking it is like trusting a dataset without asking where it came from. In both cases the answer is the same: **check it against something independent (your own prediction, the data itself, common sense) before you rely on it.**
+
+This matters after the course too. Employers and collaborators generally don't care whether you used AI to write code. They care whether you can explain it, fix it, adapt it, and trust the result. The explain, predict, check habit is what makes that possible.
+
+## Setting up {#sec-ai-setup}
+
+:::{.callout-note}
+## Before Week 1
+
+1. **Choose your AI tool.** [TO CONFIRM: name the university-approved tool here, if there is one.] Check that you can log in before the first workshop.
+2. **Leave RStudio's built-in AI turned off.** RStudio can show AI code suggestions as you type (GitHub Copilot, under *Tools > Global Options > Copilot*). It's off by default; please leave it that way. Suggestions that appear as you type skip the explain, predict, check steps, and for the assessment they leave no record of your AI use.
+:::

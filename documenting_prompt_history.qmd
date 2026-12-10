@@ -1,0 +1,25 @@
+# Documenting your AI use {.unnumbered #sec-documenting-ai}
+
+If you use AI tools to help with your code for the assessment, you need to submit a record of how you used them, alongside your code. This page explains how. It should take a few minutes, not hours.
+
+There's no penalty for using AI in the ways the assessment brief allows. The record just makes your use clear and checkable, and it's useful for you too if you need to remember later why your code looks the way it does.
+
+## What to do
+
+1. **Use one conversation for the assignment.** When you start work on the assignment, open a new chat in your AI tool and give it a clear name (e.g. "Data Skills assessment"). Use that conversation for all your AI help with the assignment. If you end up with more than one, that's fine: just keep them all.
+2. **Save it at the end of each working session.** Copy the whole conversation (your prompts and the AI's replies) and paste it into a file called `ai-log`. A Word document or a plain-text file is fine. If your tool has an export or download option, you can use that instead. Don't edit or tidy it up: include the parts that didn't work, too.
+3. **Write a short note at the top of the file.** In 3–5 sentences, in your own words, say which tool(s) you used, what you used them for, and one thing the AI suggested that you changed, rejected or had to fix (and why).
+4. **Submit the file with your code.** Name it with your student ID (e.g. `1234567-ai_log.docx`). It doesn't count toward your word limit and isn't marked.
+
+## An example note
+
+> *I used Claude for help with my code. I mostly asked it to explain error messages and to fix a line chart where the years were in the wrong order. Its first fix turned the Year column into text, which broke the chart, so I asked it to explain why and tried a different approach. I also asked it why my count of songs per artist looked wrong, which helped me see that some artist names were spelled in more than one way.*
+
+## Practical points
+
+- **Include everything, unedited.** This is the one firm rule. The assessment brief treats a missing or incomplete record as incomplete disclosure.
+- **Screenshots are fine** if your tool makes copying difficult. Take them as you go, and capture the whole conversation, not just what's on screen.
+- **Don't submit share links.** Copy or export the conversation instead. Some share links can be viewed by anyone who has them.
+- **AI built into your code editor** (e.g. Copilot autocomplete in RStudio) leaves no conversation to save. Please turn it off while working on the assignment.
+- **You only need a record for the assignment**, not for every time you used AI during the term.
+- **If you didn't use any AI tools**, you don't need this file. Just say so in your submission, as the brief asks.
