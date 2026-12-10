@@ -25,8 +25,8 @@ book:
       chapters:
       - ai_coding_guidance_for_students.qmd
       - documenting_prompt_history.qmd
-    - href: weeks/00-03_installing_r.qmd
-      text: "Week 1: Introduction"
+    - href: 00-03_installing_r.qmd
+      text: "Week 0: Installing R"
     - href: weeks/week_01_intro.qmd
       text: "Week 1: Introduction"
       # chapters:
