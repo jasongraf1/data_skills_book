@@ -1,0 +1,97 @@
+project:
+  type: book
+
+page-footer:
+  left: |
+    Written by Jason Grafmiller.
+  right: |
+    This book was built with <a href="https://quarto.org/">Quarto</a>.
+
+book:
+  title: "Data Skills for the Digital World"
+  author: "Jason Grafmiller<br>[j.grafmiller@bham.ac.uk](mailto:j.grafmiller@bham.ac.uk)"
+  date: "today"
+  date-format: "D MMMM, YYYY"
+  cover-image: "_images/laptop_cat.jpg"
+  chapters:
+    - index.qmd
+    - part: "Preliminaries"
+      chapters:
+      - 00-01_outline.qmd
+      - 00-02_anyone_can_code.qmd
+      - 00-03_installing_r.qmd
+      - 00-04_how_to_use_this.qmd
+    - href: weeks/week_01_intro.qmd
+      text: "Week 1: Introduction"
+      # chapters:
+      # - weeks/week_01_file_system_structure.qmd
+      # - weeks/week_01_projects.qmd
+      # - weeks/week_01_workshop_guide.qmd
+    - text: "Week 2: Working with data"
+      href: weeks/week_02_intro.qmd
+    - text: "Week 3: Data trustworthiness"
+      href: weeks/week_03_intro.qmd
+    - text: "Week 4: Visualisation I"
+      href: weeks/week_04_intro.qmd
+    - text: "Week 5: Visualisation II"
+      href: weeks/week_05_intro.qmd
+    - part: "Week 6: NO CLASS"
+    - text: "Week 7: Analysing textual data"
+      href: weeks/week_07_intro.qmd
+    - text: "Week 8: Reproducibility"
+      href: weeks/week_08_intro.qmd
+    - text: "Week 9: Exploratory data analysis I"
+      href: weeks/week_09_intro.qmd
+    - text: "Week 10: Exploratory data analysis II"
+      href: weeks/week_10_intro.qmd
+    - part: "Week 11: Wrapping up"
+    - part: "AI guidance"
+      chapters:
+      - ai_coding_guidance_for_students.qmd
+      - documenting_prompt_history.qmd
+    - references.qmd
+
+bibliography: [references.bib, data_skills_refs.bib]
+link-citations: true
+csl: harvard-university-of-birmingham.csl
+
+format:
+  html:
+    mainfont: 'Roboto'
+    fontsize: 100%
+    code-copy: true
+    number-depth: 3
+    toc-depth: 3
+    toc-title: "Module Content"
+    theme: 
+      light: 
+        - flatly
+        - "_styles/custom.scss"
+      dark: 
+        - darkly
+        - "_styles/custom_dark.scss"
+    css: _styles/custom_bib.css
+    include-in-header: _styles/roboto_serif.html
+    
+editor: source
+engine: knitr
+
+#tbl-cap-location: top
+#fig-cap-location: bottom
+filters:
+  - lightbox
+lightbox: auto
+
+execute:
+  echo: true
+  message: false
+  warning: false
+  freeze: auto
+  fig-dpi: 300
+
+knitr:
+  opts_chunk: 
+    tidy: styler
+
+
+
