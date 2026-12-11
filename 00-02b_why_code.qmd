@@ -1,21 +1,21 @@
 # Why learn a programming language? {.unnumbered}
 
-So programming may not be a natural or neutral skill, but it can be a very *useful* one. A few things even just a little bit of coding can do for you:
+Programming (coding) may not be a natural or neutral skill, but it can be a very *useful* one. Here are a few things a little bit of coding can do for you:
 
-- **Enhance Problem-Solving and Critical Thinking:** Coding exercises your analytical muscles by forcing you to break down large problems into smaller steps, identify patterns, and find creative solutions.
-- **Unlock New Ways to Express and Share Ideas:** Code can become a tool for creativity. Imagine building interactive projects that illustrate theoretical concepts, visualize information in new ways, or create digital tools to aid and communicate your work (like this book/site).
-- **Expand Research Possibilities:** Many humanities fields use digital methods and computational analysis. Basic programming skills can help you work with data, analyse texts at scale, and uncover hidden patterns.
-- **Help You Become a Better Communicator:** Learning the language of programming will help you communicate more effectively with others (students, colleagues, employers) and understand how technology shapes our world.
-- **Improve Efficiency:** Even basic coding knowledge can help you streamline tasks for more efficient organisation.
+- **Enhance problem-solving and critical thinking:** Coding exercises your analytical muscles by forcing you to break down large problems into smaller steps, identify patterns, and find creative solutions.
+- **Help you to express and share your ideas:** Code can become a tool for creativity. I've used my skills to build interactive projects that illustrate [theoretical](https://jasongraf1.github.io/tutorials/how_sound_travels_through_air.html) [concepts](https://jasongraf1.github.io/tutorials/source_filter.html), visualize information in new ways, or create digital tools to aid and communicate your work (like this book/site).
+- **Expand research possibilities:** Many humanities fields use digital methods and computational analysis. Basic programming skills can help you work with data and even build [new tools](https://jasongraf1.github.io/tutorials/qualtrics_map_task/builder.html) for your research.
+- **Help You become a better communicator:** Learning the language of programming will help you communicate more effectively with others (students, colleagues, employers) and understand how technology shapes our world.
+- **Improve efficiency:** Even basic coding knowledge can help you streamline tasks for more efficient organisation.
 - **Enable you to create fully** ***reproducible*** **workflows:** When you record the steps of your work in code, that code serves as a record of everything you have done and can then be used to replicate your work *exactly* as you originally did it. Reproducibility is a *big* issue particularly in the academic world. "Point-and-click" tools like Excel and many other applications do not record the actions you take, which makes it impossible for someone (including yourself) to know what exactly has been done.
-- **Boost Digital Literacy:** Understanding "how things work" behind the scenes is incredibly empowering. Coding gives you a peek into the inner workings of websites, apps, and digital tools you use daily.
+- **Boost digital literacy:** Understanding "how things work" behind the scenes is incredibly empowering. Coding gives you a peek into the inner workings of websites, apps, and digital tools you use daily.
 
 
 ## Why learn R?
 
 When it comes to programming languages for data analysis, there are *a lot* of options out there. You'll find a lot of discussion online about "which language is better, Python or R or ..." I find these debates tiresome and particularly unhelpful to beginners. What really matters is that you just get started with *any* language, and develop the skills to work efficiently in that language. Once you have one language under your belt, adapting to another becomes much easier. Different languages have their (dis)advantages, and in time you can find one that works best for what you need.
 
-In this module, our main objective is to get you comfortable in the world of coding, and R is a very powerful, yet very friendly place to start, especially for those who have no background of computing. So, let's enjoy the journey of learning a simple yet flexible language for exploring data!
+In this module, our main objective is to get you comfortable in the world of coding, and R is a very powerful, yet very friendly place to start, especially for those who have no background of coding. 
 
 My personal reasons for using R:
 
@@ -26,7 +26,7 @@ My personal reasons for using R:
 :::{.callout-info}
 ## But Python...
 
-It is true that Python is becoming more popular among dedicated data scientists and IT / NLP specialists. But in practice, there is not much you can do in Python that can't be done in R, and vice versa. Generally speaking, if you want to go into the industry and become a developer or programmer, you might be better off with Python (or another language like [Rust](https://www.rust-lang.org/)). Python also has better interfaces with modern Large Language Models and AI platforms, making it very attractive for folks wanting to utilise AI programmatically.  
+It is true that Python is becoming more popular among dedicated data scientists and IT / NLP specialists. But in practice, there is not much you can do in Python that can't be done in R, and vice versa. Generally speaking, if you want to go into industry and become a developer or programmer, you might be better off with Python (or another language like [Rust](https://www.rust-lang.org/)). Python also has better interfaces with modern Large Language Models and AI platforms, making it very attractive for folks wanting to utilise AI programmatically.  
 
 That said, if you are planning to continue on in academia, or in a role that focuses on communication with some data analysis, I would definitely recommend R.
 :::

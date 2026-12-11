@@ -23,20 +23,19 @@ The **prework exercises are not busywork**. They are what makes the workshop act
 The more of the "typing it out" you've already done before class, the more mental space you'll have in class for the parts that matter most: thinking critically about what the data shows, questioning it, and communicating it well. Skipping the prework doesn't save you time, it just pushes some easier parts into the classroom, leaving less time to get the most out of the discussion. 
 :::
 
+## Don't overlook the importance of Organisation!
 
-## Recommendation 1: Create a project working directory
+### Recommendation 1: Keep all you work in a project working directory
 
-Each week's content can be found on the relevant week's page. I strongly recommend you keep all your files (code and data) in a single working directory that you name clearly, e.g. `data_skills_module/`, and that is linked to an RStudio project (so you can just open with `data_skills_module.Rproj`). 
+Each week's content can be found on the relevant week's page. I strongly recommend you keep all your files (code and data) in a **single working directory** that you name clearly, e.g. `data_skills_module/`, and that is linked to an RStudio project (so you can just open with `data_skills_module.Rproj`). 
 
-You can have subdirectories to keep things organised, e.g. `data/`, `exercises/`, or `assignemnt/`, but all of these should be contained *within* the main directory. 
+You can have subdirectories to keep things organised, e.g. `data/`, `exercises/`, or `assignemnt/`, but all of these should be contained *within* the main working directory. 
 
-## Recommendation 2: Keep your files organised!
+### Recommendation 2: Keep your files organised!
 
-I strongly recommend establishing a **naming convention for your files**. A file naming convention is simply a system for naming files in a way that describes what they contain and how they relate to other files.
+I strongly recommend establishing a **naming convention for your files**. A file naming convention is simply a system for naming files in a way that describes what they contain and how they relate to other files. Naming conventions help you stay organised and quickly identify your files. In a shared or collaborative group file-sharing setting, it will help others more easily navigate your work.
 
-File naming conventions help you stay organized and quickly identify your files. In a shared or collaborative group file-sharing setting, it will help others more easily navigate your work.
-
-!["Documents" <https://xkcd.com/1459/>](_images/documents_2x.png){fig-align="left" width="50%"}
+![DON'T DO THIS! ("Documents" <https://xkcd.com/1459/>)](_images/documents_2x.png){fig-align="left" width="50%"}
 
 
 Generally, I follow and recommend the [Tidyverse style guide](https://style.tidyverse.org/index.html), and I encourage you to take a look through it, especially the first two parts about [Files](https://style.tidyverse.org/files.html) and [Syntax](https://style.tidyverse.org/syntax.html)
@@ -45,11 +44,9 @@ The basic rule of thumb is that **file names should be meaningful**. Avoid using
 
 Ideally, good file names should:
 
-1. **Be Machine Readable.** Names should be easy to search, easy to filter, and easy to extract info from, e.g. by splitting. So names should **avoid** spaces, accented characters, and punctuation (other than `_` or `-`)
-2. **Be Human Readable.** it should be easy to figure out what something is, based on its name
-3. **Play well with default ordering**. Generally this means put something numeric first, use ISO 8601 date standard (`YYYY-MM-DD`), and pad numbers with zeros (e.g. order months from `01`, `02`, ..., `12` **not** `1`, `2`, ...)
-
-!["ISO-8601" <https://xkcd.com/1179/>](_images/iso_8601_2x.png){fig-align="left" width="50%"}
+1. **Be machine readable.** Names should be easy to search, easy to filter, and easy to extract info from, e.g. by splitting. So names should **avoid spaces**, accented characters, and punctuation (other than `_` or `-`)
+2. **Be human readable.** It should be easy for a human reader (including you) to figure out what something is, based on its name
+3. **Play well with default ordering**. Generally this means put something numeric first, use [ISO 8601 date standard](https://xkcd.com/1179/) (`YYYY-MM-DD`), and pad numbers with zeros (e.g. order months from `01`, `02`, ..., `12` **not** `1`, `2`, ...)
 
 Another rule that doesn't often get mentioned is that **when downloading or copying a file, especially a data file, it's best to** ***preserve the original name***. This is for transparency and traceability down the line. You can rename copies or altered versions according to better conventions, and document this in your code, but it is also a very good idea to keep a totally unaltered original version. 
 
